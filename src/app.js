@@ -282,7 +282,7 @@ if (typeof document !== "undefined") (function () {
       '</section>' +
       '</main>';
     changerEcran(h);
-    lierActions({ entrainement: configEntrainement, fiches: function () { fiches(null, ""); },
+    lierActions({ entrainement: configEntrainement, fiches: ouvrirFiches,
       examen: configExamen, faibles: lancerPointsFaibles, stats: stats });
   }
   function carteMode(action, cls, icone, titre, texte, meta) {
@@ -748,6 +748,10 @@ if (typeof document !== "undefined") (function () {
     }
     return res + esc(texte.slice(dep));
   }
+  // Réponses masquées par défaut (projection en classe) : on les dévoile question par question
+  var fichesVues = {}, fichesTout = false;
+  function ouvrirFiches() { fichesVues = {}; fichesTout = false; fiches(null, ""); }
+
   function fiches(theme, recherche) {
     var terme = recherche.trim();
     var nt = normaliser(terme);
@@ -756,20 +760,29 @@ if (typeof document !== "undefined") (function () {
       if (!nt) return true;
       return normaliser(q.question + " " + q.reponses.join(" ") + " " + q.sousTheme).indexOf(nt) >= 0;
     });
-    var h = '<main class="page"><h1>Révision / fiches</h1><p class="sous-titre">Chaque question avec sa ou ses bonnes réponses.</p>' +
+    var h = '<main class="page"><h1>Révision / fiches</h1><p class="sous-titre">Réfléchissez, puis cliquez sur « Voir la réponse » pour vérifier.</p>' +
       htmlOnglets(theme, false) + '<div class="sous-onglets">' +
       '<label class="sr-only" for="recherche">Rechercher</label>' +
       '<input class="champ" id="recherche" type="search" placeholder="🔍 Rechercher un mot (ex. : désenfumage, BAES, extincteur…)" value="' + esc(recherche) + '">' +
-      '<p class="aide" style="margin-top:.5rem" aria-live="polite">' + liste.length + ' question' + (liste.length > 1 ? "s" : "") + '</p></div>' +
+      '<div class="barre-fiches"><p class="aide" aria-live="polite">' + liste.length + ' question' + (liste.length > 1 ? "s" : "") + '</p>' +
+      '<button class="btn" id="tout-voir" aria-pressed="' + fichesTout + '">' + (fichesTout ? "🙈 Tout masquer" : "👁 Tout afficher") + '</button></div></div>' +
       '<div id="liste-fiches" style="margin-top:1rem">';
     if (!liste.length) h += '<p class="vide">Aucune question ne correspond.</p>';
     liste.forEach(function (q) {
-      h += '<article class="carte fiche"><span class="ref">' + esc(q.theme) + ' · Q' + esc(q.numero) + '</span>' +
-        '<span class="pastille">' + esc(q.sousTheme) + '</span><p class="enonce">' + surligner(q.question, terme) + '</p><ul>';
+      // Grand numéro de question (numérotation de l'Excel, propre à chaque thème)
+      var vue = fichesTout || !!fichesVues[q.id];
+      h += '<article class="carte fiche' + (vue ? " revelee" : "") + '" data-fiche="' + esc(q.id) + '"><div class="fiche-tete">' +
+        '<span class="num-question" aria-label="Question ' + esc(q.numero) + '">Q' + esc(q.numero) + '</span>' +
+        '<span class="pastille">' + esc(q.theme) + ' · ' + esc(q.sousTheme) + '</span></div>' +
+        '<p class="enonce">' + surligner(q.question, terme) + '</p><ul>';
       q.reponses.forEach(function (r, i) {
-        h += '<li class="' + (q.correctes.indexOf(i) >= 0 ? "bonne" : "") + '">' + surligner(r, terme) + '</li>';
+        var bonne = q.correctes.indexOf(i) >= 0;
+        h += '<li class="' + (bonne ? "bonne" : "") + '"><span class="touche" aria-hidden="true">' + (i + 1) + '</span>' +
+          '<span class="texte">' + surligner(r, terme) + '</span>' +
+          (bonne ? '<span class="etat">✓<span class="mot"> Bonne réponse</span></span>' : "") + '</li>';
       });
-      h += '</ul>' + htmlExplication(q) + '</article>';
+      h += '</ul><button class="btn btn-voir" data-voir="' + esc(q.id) + '" aria-expanded="' + vue + '">' +
+        (vue ? "🙈 Masquer la réponse" : "👁 Voir la réponse") + '</button>' + htmlExplication(q) + '</article>';
     });
     h += '</div></main>';
     changerEcran(h);
@@ -779,6 +792,23 @@ if (typeof document !== "undefined") (function () {
     champ.oninput = function () {
       clearTimeout(tempo);
       tempo = setTimeout(function () { fiches(theme, champ.value); }, 200);
+    };
+    // « Voir la réponse » : bascule une seule fiche, sans tout redessiner
+    app.querySelectorAll("[data-voir]").forEach(function (b) {
+      b.onclick = function () {
+        var id = b.getAttribute("data-voir");
+        var vue = !app.querySelector('[data-fiche="' + id + '"]').classList.contains("revelee");
+        fichesVues[id] = vue;
+        b.closest(".fiche").classList.toggle("revelee", vue);
+        b.setAttribute("aria-expanded", vue);
+        b.textContent = vue ? "🙈 Masquer la réponse" : "👁 Voir la réponse";
+      };
+    });
+    app.querySelector("#tout-voir").onclick = function () {
+      fichesTout = !fichesTout; fichesVues = {};
+      var y = window.scrollY;
+      fiches(theme, champ.value);
+      window.scrollTo(0, y);
     };
     app.querySelectorAll("[data-onglet]").forEach(function (b) {
       b.onclick = function () {

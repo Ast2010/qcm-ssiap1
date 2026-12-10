@@ -245,12 +245,27 @@ html.sombre .lien { color: #EF9A9A; }
 
 /* ---------- Fiches de révision ---------- */
 .fiche { margin-bottom: .75rem; }
-.fiche .enonce { font-size: 1.05rem; }
-.fiche ul { margin: .4rem 0 0; padding: 0; list-style: none; display: grid; gap: .2rem; }
-.fiche li { padding: .25rem .6rem; border-radius: 6px; color: var(--texte-2); }
-.fiche li.bonne { background: var(--ok-fond); color: var(--ok); font-weight: 600; }
-.fiche li.bonne::before { content: "✓ "; }
-.fiche .ref { font-size: .78rem; color: var(--texte-2); float: right; }
+.fiche-tete { display: flex; align-items: center; gap: .75rem; flex-wrap: wrap; margin-bottom: .6rem; }
+.fiche-tete .pastille { margin-bottom: 0; }
+.num-question {
+  display: inline-grid; place-items: center; min-width: 3.2rem; height: 3.2rem; padding: 0 .6rem;
+  border-radius: 10px; background: var(--rouge); color: #fff; font-size: 1.35rem; font-weight: 800;
+}
+.fiche .enonce { font-size: 1.2rem; }
+.fiche ul { margin: .6rem 0 0; padding: 0; list-style: none; display: grid; gap: .35rem; }
+.fiche li {
+  display: flex; align-items: center; gap: .75rem; padding: .45rem .7rem; border-radius: 8px;
+  border: 1px solid var(--bord); font-size: 1.05rem;
+}
+.fiche li .touche {
+  flex: none; width: 2rem; height: 2rem; border-radius: 6px; background: var(--surface-2);
+  display: grid; place-items: center; font-size: 1rem; font-weight: 800; color: var(--texte);
+}
+.fiche li .texte { flex: 1; }
+.fiche li .etat { flex: none; font-size: .8rem; font-weight: 700; }
+.fiche li.bonne { background: var(--ok-fond); border-color: var(--ok-bord); color: var(--ok); font-weight: 600; }
+.fiche li.bonne .touche { background: var(--ok-bord); color: #fff; }
+html.sombre .fiche li.bonne .touche { color: #15191B; }
 mark { background: #FFE082; color: #000; border-radius: 2px; }
 
 /* ---------- Résultats ---------- */
@@ -306,3 +321,14 @@ dialog .actions { justify-content: flex-end; }
 .explication strong { display: block; margin-bottom: .15rem; font-size: .85rem; letter-spacing: .02em; }
 html.sombre .explication { border-left-color: var(--texte-2); }
 @media print { .explication { border: 1px solid #999; background: none; } }
+@media (max-width: 600px) { .fiche li .etat .mot { display: none; } .fiche li .etat { font-size: 1.1rem; } }
+
+/* ---------- Fiches : réponses masquées tant qu'on n'a pas cliqué « Voir la réponse » ---------- */
+.fiche:not(.revelee) li.bonne { background: transparent; border-color: var(--bord); color: inherit; font-weight: 400; }
+.fiche:not(.revelee) li.bonne .touche { background: var(--surface-2); color: var(--texte); }
+.fiche:not(.revelee) li .etat,
+.fiche:not(.revelee) .explication { display: none; }
+.btn-voir { margin-top: .75rem; }
+.fiche.revelee .btn-voir { background: var(--surface-2); }
+.barre-fiches { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-top: .5rem; flex-wrap: wrap; }
+.barre-fiches .aide { margin: 0; }

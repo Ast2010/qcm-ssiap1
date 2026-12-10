@@ -85,6 +85,17 @@ require("fs").mkdirSync(CAPTURES, { recursive: true });
     await p.click("#b-accueil");
     await p.click('[data-action="fiches"]');
     assert.strictEqual(await p.locator(".fiche").count(), 230);
+    // Réponses masquées par défaut (projection en classe)
+    assert.strictEqual(await p.locator(".fiche .explication:visible").count(), 0);
+    assert.strictEqual(await p.locator(".fiche .etat:visible").count(), 0);
+    await p.locator("[data-voir]").first().click();
+    assert.strictEqual(await p.locator(".fiche .explication:visible").count(), 1);
+    await p.locator("[data-voir]").first().click();
+    assert.strictEqual(await p.locator(".fiche .explication:visible").count(), 0);
+    await p.click("#tout-voir");
+    assert.strictEqual(await p.locator(".fiche.revelee").count(), 230);
+    await p.click("#tout-voir");
+    assert.strictEqual(await p.locator(".fiche.revelee").count(), 0);
     await p.click('[data-onglet="IGH"]');
     assert.strictEqual(await p.locator(".fiche").count(), 26);
     await p.fill("#recherche", "desenfumage");
