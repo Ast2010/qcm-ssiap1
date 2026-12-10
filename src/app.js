@@ -434,6 +434,10 @@ if (typeof document !== "undefined") (function () {
     });
     return h + "</ul>";
   }
+  /** Encadré « À retenir » (explication courte de la bonne réponse). */
+  function htmlExplication(q) {
+    return q.explication ? '<div class="explication"><strong>💡 À retenir</strong> ' + esc(q.explication) + '</div>' : "";
+  }
   function numerosBonnes(it) {
     return it.ordre.map(function (i, pos) { return it.q.correctes.indexOf(i) >= 0 ? pos + 1 : null; })
       .filter(function (x) { return x; }).join(", ");
@@ -462,7 +466,8 @@ if (typeof document !== "undefined") (function () {
     if (corrige) {
       var ok = estJuste(it.q.correctes, it.coches);
       h += '<div class="bilan ' + (ok ? "ok" : "ko") + '" role="status">' +
-        (ok ? "✓ Bonne réponse" : "✗ Réponse incorrecte — bonne(s) réponse(s) : " + numerosBonnes(it)) + '</div>';
+        (ok ? "✓ Bonne réponse" : "✗ Réponse incorrecte — bonne(s) réponse(s) : " + numerosBonnes(it)) + '</div>' +
+        htmlExplication(it.q);
     }
 
     h += '<div class="actions"><button class="btn" data-action="prec"' + (s.index ? "" : " disabled") + '>← Précédente</button>';
@@ -630,7 +635,7 @@ if (typeof document !== "undefined") (function () {
     s.items.forEach(function (it, k) {
       h += '<section class="carte correction-item"><div class="entete-q"><span class="pastille">Q' + (k + 1) + ' · ' + esc(it.q.theme) + ' · ' + esc(it.q.sousTheme) + '</span>' +
         '<span class="badge ' + (it.juste ? "admis" : "ajourne") + '">' + (it.juste ? "✓ 1 pt" : (it.coches.length ? "✗ 0 pt" : "— sans réponse")) + '</span></div>' +
-        '<p class="enonce">' + esc(it.q.question) + '</p>' + htmlReponses(it, true, false) + '</section>';
+        '<p class="enonce">' + esc(it.q.question) + '</p>' + htmlReponses(it, true, false) + htmlExplication(it.q) + '</section>';
     });
     h += '</main>';
     changerEcran(h);
@@ -764,7 +769,7 @@ if (typeof document !== "undefined") (function () {
       q.reponses.forEach(function (r, i) {
         h += '<li class="' + (q.correctes.indexOf(i) >= 0 ? "bonne" : "") + '">' + surligner(r, terme) + '</li>';
       });
-      h += '</ul></article>';
+      h += '</ul>' + htmlExplication(q) + '</article>';
     });
     h += '</div></main>';
     changerEcran(h);

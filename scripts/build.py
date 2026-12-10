@@ -67,12 +67,23 @@ def appliquer_corrections(donnees: dict) -> int:
     return n
 
 
+def charger_explications() -> dict:
+    """Explications courtes affichées après chaque réponse (data/explications.json)."""
+    f = DATA / "explications.json"
+    return json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
+
+
 def donnees_pour_app(donnees: dict) -> dict:
     """Ne garde que les champs utiles à l'application (allège le fichier)."""
+    expl = charger_explications()
+    sans = [q["id"] for q in donnees["questions"] if not expl.get(q["id"])]
+    if sans:
+        print(f"  ⚠ {len(sans)} question(s) sans explication : {', '.join(sans[:10])}")
     questions = [{
         "id": q["id"], "theme": q["theme"], "sousTheme": q["sousTheme"] or "Autres",
         "numero": q["numero"], "question": q["question"], "reponses": q["reponses"],
         "correctes": q["correctes"], "multiple": q["multiple"],
+        "explication": expl.get(q["id"], ""),
     } for q in donnees["questions"]]
     themes = [{"theme": t["theme"], "prevision": t["prevision"]} for t in donnees["meta"]["themes"]]
     return {"source": donnees["meta"]["source"], "themes": themes, "questions": questions}

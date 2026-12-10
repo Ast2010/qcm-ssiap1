@@ -67,12 +67,14 @@ require("fs").mkdirSync(CAPTURES, { recursive: true });
     for (const k of ["2", "3", "4"]) await p.keyboard.press(k);
     await p.keyboard.press("Enter");
     assert(await p.isVisible(".bilan.ok"));
+    assert((await p.textContent(".explication")).includes("triangle du feu"));
     assert.strictEqual(await p.locator(".reponse.juste").count(), 3);
     await p.keyboard.press("Enter");                       // question suivante
     assert((await p.textContent(".compteur")).includes("Question 2 / 34"));
     await repondreJuste(p, false);                          // mauvaises réponses
     await p.click('[data-action="valider"]');
     assert(await p.isVisible(".bilan.ko"));
+    assert(await p.isVisible(".explication"));
     assert(await p.locator(".reponse.manquee, .reponse.fausse").count() > 0);
     await p.screenshot({ path: CAPTURES + "/3-entrainement-corrige.png", fullPage: true });
     await p.keyboard.press("ArrowLeft");
@@ -113,6 +115,7 @@ require("fs").mkdirSync(CAPTURES, { recursive: true });
     assert.strictEqual((await p.textContent(".verdict .note")).trim(), "12 / 30");
     assert.strictEqual((await p.textContent(".verdict .mention")).trim(), "ADMIS");
     assert.strictEqual(await p.locator(".correction-item").count(), 30);
+    assert.strictEqual(await p.locator(".correction-item .explication").count(), 30);
     await p.screenshot({ path: CAPTURES + "/6-resultat.png" });
   });
 

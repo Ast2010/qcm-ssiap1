@@ -297,3 +297,12 @@ dialog .actions { justify-content: flex-end; }
   #impression .corrige li::before { content: none; }
   #impression .corrige .bonne { font-weight: 700; }
 }
+
+/* ---------- Explication « À retenir » ---------- */
+.explication {
+  margin-top: .75rem; padding: .75rem 1rem; border-radius: var(--rayon);
+  background: var(--surface-2); border-left: 4px solid var(--anthracite-2); line-height: 1.45;
+}
+.explication strong { display: block; margin-bottom: .15rem; font-size: .85rem; letter-spacing: .02em; }
+html.sombre .explication { border-left-color: var(--texte-2); }
+@media print { .explication { border: 1px solid #999; background: none; } }
