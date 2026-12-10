@@ -324,10 +324,18 @@ html.sombre .explication { border-left-color: var(--texte-2); }
 @media (max-width: 600px) { .fiche li .etat .mot { display: none; } .fiche li .etat { font-size: 1.1rem; } }
 
 /* ---------- Fiches : réponses masquées tant qu'on n'a pas cliqué « Voir la réponse » ---------- */
-.fiche:not(.revelee) li.bonne { background: transparent; border-color: var(--bord); color: inherit; font-weight: 400; }
-.fiche:not(.revelee) li.bonne .touche { background: var(--surface-2); color: var(--texte); }
-.fiche:not(.revelee) li .etat,
+/* Mode « sans les réponses » : on cache aussi les bonnes réponses */
+.fiche.mode-sans:not(.revelee) li.bonne { background: transparent; border-color: var(--bord); color: inherit; font-weight: 400; }
+.fiche.mode-sans:not(.revelee) li.bonne .touche { background: var(--surface-2); color: var(--texte); }
+.fiche.mode-sans:not(.revelee) li .etat { display: none; }
+/* Dans les deux modes, l'explication n'apparaît qu'après le clic */
 .fiche:not(.revelee) .explication { display: none; }
+.choix-mode { display: inline-flex; gap: 0; }
+.choix-mode .btn { border-radius: 0; }
+.choix-mode .btn:first-child { border-radius: 8px 0 0 8px; }
+.choix-mode .btn:last-child { border-radius: 0 8px 8px 0; border-left: 0; }
+.choix-mode .btn[aria-pressed="true"] { background: var(--anthracite); border-color: var(--anthracite); color: #fff; }
+html.sombre .choix-mode .btn[aria-pressed="true"] { background: #CFD8DC; border-color: #CFD8DC; color: #15191B; }
 .btn-voir { margin-top: .75rem; }
 .fiche.revelee .btn-voir { background: var(--surface-2); }
 .barre-fiches { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-top: .5rem; flex-wrap: wrap; }

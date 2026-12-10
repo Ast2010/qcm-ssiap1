@@ -85,17 +85,19 @@ require("fs").mkdirSync(CAPTURES, { recursive: true });
     await p.click("#b-accueil");
     await p.click('[data-action="fiches"]');
     assert.strictEqual(await p.locator(".fiche").count(), 230);
-    // Réponses masquées par défaut (projection en classe)
+    // Mode « avec les réponses » (défaut) : bonnes réponses visibles, explications cachées
+    assert(await p.locator(".fiche .etat:visible").count() > 200);
     assert.strictEqual(await p.locator(".fiche .explication:visible").count(), 0);
-    assert.strictEqual(await p.locator(".fiche .etat:visible").count(), 0);
     await p.locator("[data-voir]").first().click();
     assert.strictEqual(await p.locator(".fiche .explication:visible").count(), 1);
-    await p.locator("[data-voir]").first().click();
+    // Mode « sans les réponses » : rien de visible tant qu'on n'a pas cliqué
+    await p.click('[data-mode="sans"]');
+    assert.strictEqual(await p.locator(".fiche .etat:visible").count(), 0);
     assert.strictEqual(await p.locator(".fiche .explication:visible").count(), 0);
-    await p.click("#tout-voir");
-    assert.strictEqual(await p.locator(".fiche.revelee").count(), 230);
-    await p.click("#tout-voir");
-    assert.strictEqual(await p.locator(".fiche.revelee").count(), 0);
+    await p.locator("[data-voir]").first().click();
+    assert(await p.locator(".fiche").first().locator(".etat:visible").count() > 0);
+    assert.strictEqual(await p.locator(".fiche .explication:visible").count(), 1);
+    await p.click('[data-mode="avec"]');
     await p.click('[data-onglet="IGH"]');
     assert.strictEqual(await p.locator(".fiche").count(), 26);
     await p.fill("#recherche", "desenfumage");
