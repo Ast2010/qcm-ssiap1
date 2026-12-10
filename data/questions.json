@@ -1,0 +1,5900 @@
+{
+ "meta": {
+  "source": "Nouveau QCM SSIAP 1(1).xls",
+  "themes": [
+   {
+    "theme": "Feu",
+    "prevision": 3,
+    "sousThemes": {
+     "1": "La combustion",
+     "2": "Les classes de feux",
+     "3": "Les fumées et ses dangers",
+     "4": "Les modes de propagation",
+     "5": "Les agents extincteurs, modes d'action des agents extincteurs",
+     "6": "Réaction au feu",
+     "7": "Resistance au feu",
+     "8": "Causes des incendies"
+    },
+    "notes": []
+   },
+   {
+    "theme": "ERP",
+    "prevision": 6,
+    "sousThemes": {
+     "1": "Principes généraux",
+     "2": "Distribution intérieure, classement des locaux",
+     "3": "Desserte des bâtiments",
+     "4": "Evacuation (dégagements, balisage, …)",
+     "5": "Le désenfumage",
+     "6": "L'éclairage de sécurité",
+     "7": "Textes et therminologie"
+    },
+    "notes": []
+   },
+   {
+    "theme": "Classement ERP",
+    "prevision": 1,
+    "sousThemes": {
+     "1": "Types et catégorie",
+     "2": "Etablissements installés dans un bâtiment",
+     "3": "Etablissements spéciaux"
+    },
+    "notes": []
+   },
+   {
+    "theme": "Classement IGH",
+    "prevision": 1,
+    "sousThemes": {
+     "1": "Types",
+     "2": "Autres"
+    },
+    "notes": [
+     "ligne 3 : sous-thème n°9 sans libellé (ignoré)"
+    ]
+   },
+   {
+    "theme": "IGH",
+    "prevision": null,
+    "sousThemes": {
+     "1": "Construction",
+     "2": "Evacuation",
+     "3": "Désenfumage",
+     "4": "Moyens de secours spécifiques",
+     "5": "Autres"
+    },
+    "notes": []
+   },
+   {
+    "theme": "I T",
+    "prevision": null,
+    "sousThemes": {
+     "1": "Ascenseurs, nacelles",
+     "2": "Installations fixes d'extinction automatique",
+     "3": "Installations électriques",
+     "4": "Colonnes séches et humides"
+    },
+    "notes": []
+   },
+   {
+    "theme": "Les MS",
+    "prevision": null,
+    "sousThemes": {
+     "1": "Moyens portatifs",
+     "2": "Moyens fixes",
+     "3": "Mode de fonctionnement",
+     "4": "Entretien élémentaire",
+     "5": "Autres"
+    },
+    "notes": []
+   },
+   {
+    "theme": "Le SSI",
+    "prevision": null,
+    "sousThemes": {
+     "1": "Principes fondamentaux",
+     "2": "le SDI",
+     "3": "le SMSI",
+     "4": "La signalisation",
+     "5": "Les asservissements",
+     "6": "L'alarme",
+     "7": "Autres"
+    },
+    "notes": [
+     "ligne 46, colonne 4 : « Parmi ces propositions, quels sont les différents types de détecteurs automatiques d'incendie ? »"
+    ]
+   },
+   {
+    "theme": "Rôles et missions des agents",
+    "prevision": null,
+    "sousThemes": {
+     "1": "Le service de sécurité (Arrêté, missions, …)",
+     "2": "Consignes de sécurité et main courante",
+     "3": "Le P.C.Sécurité",
+     "4": "Rondes et surveillance des travaux",
+     "5": "Mise en œuvre des MS (méthode, protection individuelle,…)",
+     "6": "Appel et réception des secours",
+     "7": "Autres"
+    },
+    "notes": []
+   }
+  ]
+ },
+ "questions": [
+  {
+   "id": "feu-01",
+   "theme": "Feu",
+   "sousTheme": "La combustion",
+   "sousThemeNum": "1",
+   "numero": "1",
+   "question": "Quels sont les éléments qui constituent le triangle du feu ?",
+   "reponses": [
+    "le gaz carbonique",
+    "le comburant",
+    "le combustible",
+    "l'énergie d'activation",
+    "la poudre",
+    "l'eau avec additif",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    1,
+    2,
+    3
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 9,
+    "bonnesBrut": "2 3 4",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "feu-02",
+   "theme": "Feu",
+   "sousTheme": "La combustion",
+   "sousThemeNum": "1",
+   "numero": "2",
+   "question": "Parmi ces substances, indiquez celles qui sont considérées comme étant un comburant ?",
+   "reponses": [
+    "le propane",
+    "les flammes",
+    "l'huile hydraulique",
+    "l'oxygène",
+    "les peroxydes",
+    "l'essence",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    3,
+    4
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 21,
+    "bonnesBrut": "4 5",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "feu-03",
+   "theme": "Feu",
+   "sousTheme": "Réaction au feu",
+   "sousThemeNum": "6",
+   "numero": "3",
+   "question": "Le classement M1 correspond à :",
+   "reponses": [
+    "la résistance au feu d'une porte",
+    "le potentiel d'extinction d'un extincteur",
+    "la réaction au feu d'un matériau",
+    "la manœuvre mensuelle obligatoire",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    2
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 33,
+    "bonnesBrut": "3",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "feu-04",
+   "theme": "Feu",
+   "sousTheme": "Réaction au feu",
+   "sousThemeNum": "6",
+   "numero": "4",
+   "question": "Le classement M5 correspond à :",
+   "reponses": [
+    "Incombustible",
+    "Inimflammable",
+    "Difficilement inflammable",
+    "Moyennement inflammable",
+    "Facilement inflammable",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    5
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 45,
+    "bonnesBrut": "6",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "feu-05",
+   "theme": "Feu",
+   "sousTheme": "Réaction au feu",
+   "sousThemeNum": "6",
+   "numero": "5",
+   "question": "Le classement A1 FL s'applique aux :",
+   "reponses": [
+    "Revêtement de sol",
+    "Rideaux de scène ou d'estrade",
+    "Clapets coupe-feu",
+    "Revêtements de parois",
+    "Faux plafonds",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    0
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 57,
+    "bonnesBrut": "1",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "feu-06",
+   "theme": "Feu",
+   "sousTheme": "Les agents extincteurs, modes d'action des agents extincteurs",
+   "sousThemeNum": "5",
+   "numero": "6",
+   "question": "Quels sont les modes d'action des agents extincteurs ?",
+   "reponses": [
+    "l'étouffement",
+    "le refroidissement",
+    "la conduction",
+    "l'inhibition",
+    "le réchauffement",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    0,
+    1,
+    3
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 69,
+    "bonnesBrut": "1 2 4",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "feu-07",
+   "theme": "Feu",
+   "sousTheme": "Les modes de propagation",
+   "sousThemeNum": "4",
+   "numero": "7",
+   "question": "Quels sont les modes de propagation d'un incendie ?",
+   "reponses": [
+    "le rayonnement",
+    "les projections",
+    "la conviction",
+    "la conduction",
+    "la fragmentation",
+    "la convection",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    0,
+    1,
+    3,
+    5
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 81,
+    "bonnesBrut": "1 2 4 6",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "feu-08",
+   "theme": "Feu",
+   "sousTheme": "Les classes de feux",
+   "sousThemeNum": "2",
+   "numero": "8",
+   "question": "Quels combustibles forment des braises au cours de leur combustion ?",
+   "reponses": [
+    "les liquides",
+    "les solides",
+    "les gaz",
+    "les fumées",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    1
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 93,
+    "bonnesBrut": "2",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "feu-09",
+   "theme": "Feu",
+   "sousTheme": "Les classes de feux",
+   "sousThemeNum": "2",
+   "numero": "9",
+   "question": "Quels sont, parmi les propositions suivantes, les éléments qui appartiennent à la classe de feu D ?",
+   "reponses": [
+    "le bois",
+    "l'aluminium",
+    "le butane",
+    "le magnésium",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    1,
+    3
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 105,
+    "bonnesBrut": "2 4",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "feu-10",
+   "theme": "Feu",
+   "sousTheme": "Les classes de feux",
+   "sousThemeNum": "2",
+   "numero": "10",
+   "question": "Quels sont les combustibles qui appartiennent à la classe de feu B ?",
+   "reponses": [
+    "l'huile moteur",
+    "l'alcool",
+    "la paille",
+    "certains plastiques",
+    "l'oxygène",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    0,
+    1,
+    3
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 117,
+    "bonnesBrut": "1 2 4",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "feu-11",
+   "theme": "Feu",
+   "sousTheme": "La combustion",
+   "sousThemeNum": "1",
+   "numero": "11",
+   "question": "Le pouvoir calorifique inférieur d'un matériau est :",
+   "reponses": [
+    "L'énergie produite par la combustion compléte d'un kilo de ce matériau",
+    "La capacité à produire de la chaleur à travers un matériau",
+    "L'unité de mesure pour établir le niveau de réaction au feu d'un matériau",
+    "Aucune des réponses précédentes"
+   ],
+   "correctes": [
+    0
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 129,
+    "bonnesBrut": "1",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "feu-12",
+   "theme": "Feu",
+   "sousTheme": "Réaction au feu",
+   "sousThemeNum": "6",
+   "numero": "12",
+   "question": "Quels sont les éléménts ci-dessous pour lesquels un classement de réaction au feu est demandé ?",
+   "reponses": [
+    "un revetement mural",
+    "un rétroprojecteur",
+    "un revêtement de sol",
+    "Un gros mobilier",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    0,
+    2,
+    3
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 141,
+    "bonnesBrut": "1 3 4",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "feu-13",
+   "theme": "Feu",
+   "sousTheme": "Les fumées et ses dangers",
+   "sousThemeNum": "3",
+   "numero": "13",
+   "question": "Outre la toxicité, les fumées sont susceptibles de provoquer :",
+   "reponses": [
+    "L'étouffement du feu",
+    "un effet de panique pour les personnes",
+    "une diminution de la visibilité pour les personnes en cas d'évacuation",
+    "aucune réponse précédente"
+   ],
+   "correctes": [
+    1,
+    2
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 153,
+    "bonnesBrut": "2 3",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "feu-14",
+   "theme": "Feu",
+   "sousTheme": "Réaction au feu",
+   "sousThemeNum": "6",
+   "numero": "14",
+   "question": "la réaction au feu peut être notée :",
+   "reponses": [
+    "SF",
+    "A1",
+    "CF",
+    "M0",
+    "M2",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    1,
+    3,
+    4
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 165,
+    "bonnesBrut": "2 4 5",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "feu-15",
+   "theme": "Feu",
+   "sousTheme": "La combustion",
+   "sousThemeNum": "1",
+   "numero": "15",
+   "question": "La combustion est une réaction :",
+   "reponses": [
+    "Exothermocimètrique",
+    "Exothermique",
+    "Oxydable",
+    "Exothérique",
+    "Extra-thermique",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    1
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 177,
+    "bonnesBrut": "2",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "feu-16",
+   "theme": "Feu",
+   "sousTheme": "Resistance au feu",
+   "sousThemeNum": "7",
+   "numero": "16",
+   "question": "Qu'indique le degré de résistance au feu ?",
+   "reponses": [
+    "la couleur",
+    "l'incombustibilité",
+    "la distance",
+    "la durée",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    3
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 189,
+    "bonnesBrut": "4",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "feu-17",
+   "theme": "Feu",
+   "sousTheme": "Resistance au feu",
+   "sousThemeNum": "7",
+   "numero": "17",
+   "question": "La résistance au feu s'applique :",
+   "reponses": [
+    "aux meubles",
+    "aux sapins de noël",
+    "aux objets",
+    "aux éléments de construction",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    3
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 201,
+    "bonnesBrut": "4",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "feu-18",
+   "theme": "Feu",
+   "sousTheme": "Resistance au feu",
+   "sousThemeNum": "7",
+   "numero": "18",
+   "question": "Un élément de construction qui résiste au feu peut être classé :",
+   "reponses": [
+    "coupe-feu",
+    "REI",
+    "pare-feu",
+    "E",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    0,
+    1,
+    3
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 213,
+    "bonnesBrut": "1 2 4",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "feu-19",
+   "theme": "Feu",
+   "sousTheme": "Resistance au feu",
+   "sousThemeNum": "7",
+   "numero": "19",
+   "question": "SF-PF-CF correspondent à :",
+   "reponses": [
+    "la résistance au feu des éléments de construction",
+    "la réaction au feu des matériaux de construction",
+    "les niveaux d'accés du S.S.I",
+    "aux classements d'E.R.P",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    0
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 225,
+    "bonnesBrut": "1",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "feu-20",
+   "theme": "Feu",
+   "sousTheme": "Causes des incendies",
+   "sousThemeNum": "8",
+   "numero": "20",
+   "question": "Un incendie peut être d'origine :",
+   "reponses": [
+    "alimentaire",
+    "humaine",
+    "naturelle",
+    "électrique",
+    "hydraulique",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    1,
+    2,
+    3
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 237,
+    "bonnesBrut": "2 3 4",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "feu-21",
+   "theme": "Feu",
+   "sousTheme": "Les fumées et ses dangers",
+   "sousThemeNum": "3",
+   "numero": "21",
+   "question": "Quelle est la meilleure façon d'éteindre un feu sur une conduite de gaz ?",
+   "reponses": [
+    "arroser la flamme (eau+additif)",
+    "fermer la vanne de barrage",
+    "recouvrir la fuite avec de la poudre",
+    "appeler les services Gaz de France",
+    "refroidir avec du CO2",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    1
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 249,
+    "bonnesBrut": "2",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "feu-22",
+   "theme": "Feu",
+   "sousTheme": "Causes des incendies",
+   "sousThemeNum": "8",
+   "numero": "22",
+   "question": "Quelles sont les différentes causes des incendies ?",
+   "reponses": [
+    "Naturelles",
+    "Catastrophiques",
+    "Humaines",
+    "Techniques",
+    "Réelles",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    0,
+    2,
+    3
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 261,
+    "bonnesBrut": "1 3 4",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "feu-23",
+   "theme": "Feu",
+   "sousTheme": "Les fumées et ses dangers",
+   "sousThemeNum": "3",
+   "numero": "23",
+   "question": "Quels sont les dangers des fumées ?",
+   "reponses": [
+    "d'engendrer des intoxications",
+    "de favoriser le phénomène de panique",
+    "de désorienter les personnes par manque de visibilité",
+    "de provoquer l'effondrement du bâtiment",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    0,
+    1,
+    2
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 273,
+    "bonnesBrut": "1 2 3",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "feu-24",
+   "theme": "Feu",
+   "sousTheme": "La combustion",
+   "sousThemeNum": "1",
+   "numero": "24",
+   "question": "Parmis ces propositions indiquez le (ou les) comburant(s) ?",
+   "reponses": [
+    "un combustible liquide appelé aussi carburant",
+    "Le gaz carbonique",
+    "La chaleur",
+    "l'oxygène de l'air",
+    "la couche d'ozone",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    3
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 285,
+    "bonnesBrut": "4",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "feu-25",
+   "theme": "Feu",
+   "sousTheme": "Les modes de propagation",
+   "sousThemeNum": "4",
+   "numero": "25",
+   "question": "Qu'est-ce que la conduction dans un feu ?",
+   "reponses": [
+    "c'est la transmission de la chaleur par la masse même du matériau",
+    "c'est la transmission de la chaleur par l'intermédiaire de l'air",
+    "c'est la transmission de la chaleur par l'intermédiaire d'ondes électromagnétiques",
+    "c'est la transmission de la chaleur par l'intermédiaire de particules incandescentes",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    0
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 297,
+    "bonnesBrut": "1",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "feu-26",
+   "theme": "Feu",
+   "sousTheme": "Les modes de propagation",
+   "sousThemeNum": "4",
+   "numero": "26",
+   "question": "Comment se propage la chaleur par rayonnement ?",
+   "reponses": [
+    "par la masse du matériau",
+    "par projection de particules incandescentes",
+    "par déplacement de la fumée",
+    "par mouvement des gaz chauds",
+    "par l'intermédiaire d'ondes électromagnétiques",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    4
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 309,
+    "bonnesBrut": "5",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "feu-27",
+   "theme": "Feu",
+   "sousTheme": "Les classes de feux",
+   "sousThemeNum": "2",
+   "numero": "27",
+   "question": "Afin de déterminer les agents extincteurs à utiliser, comment classe-t-on les familles de combustibles ?",
+   "reponses": [
+    "en fonction de leur dangerosité",
+    "en fonction du type de combustion (lente, vive, spontanée)",
+    "en fonction de leurs points éclairs",
+    "en fonction de leurs états (solide, liquide, gaz)",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    3
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 321,
+    "bonnesBrut": "4",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "feu-28",
+   "theme": "Feu",
+   "sousTheme": "Les modes de propagation",
+   "sousThemeNum": "4",
+   "numero": "28",
+   "question": "Qu'est-ce que la convection dans un feu ?",
+   "reponses": [
+    "c'est la transmission de la chaleur par la masse même du matériau",
+    "c'est la transmission de la chaleur par l'intermédiaire de l'air",
+    "c'est la transmission de la chaleur par l'intermédiaire d'ondes électromagnétiques",
+    "c'est la transmission de la chaleur par l'intermédiaire de particules incandescentes",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    1
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 333,
+    "bonnesBrut": "2",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "feu-29",
+   "theme": "Feu",
+   "sousTheme": "Les fumées et ses dangers",
+   "sousThemeNum": "3",
+   "numero": "29",
+   "question": "Quel(s) danger(s) représente(nt) les fumées lors d'un incendie ?",
+   "reponses": [
+    "le risque d'intoxication",
+    "aucun si les pompiers sont alertés",
+    "le manque de visibilité pour évacuer",
+    "le phénomène de panique",
+    "le risque d'inondation",
+    "le déclenchement de la détection incendie",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    0,
+    2,
+    3
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 345,
+    "bonnesBrut": "1 3 4",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "feu-30",
+   "theme": "Feu",
+   "sousTheme": "Resistance au feu",
+   "sousThemeNum": "7",
+   "numero": "30",
+   "question": "A quoi s'applique la résistance au feu ?",
+   "reponses": [
+    "Aux matériaux utilisés pour l'ameublement",
+    "Aux éléments de construction",
+    "Aux revêtements de sol",
+    "Aux piliers",
+    "A la quantité de chaleur dégagée",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    1,
+    3
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 357,
+    "bonnesBrut": "2 4",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "feu-31",
+   "theme": "Feu",
+   "sousTheme": "Les agents extincteurs, modes d'action des agents extincteurs",
+   "sousThemeNum": "5",
+   "numero": "31",
+   "question": "Le mode d'extinction d'un feu par étouffement consiste à",
+   "reponses": [
+    "faire baisser la température",
+    "se rapprocher très près des flammes",
+    "disperser le combustible",
+    "empêcher l'apport d'air",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    3
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 369,
+    "bonnesBrut": "4",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "feu-32",
+   "theme": "Feu",
+   "sousTheme": "Les agents extincteurs, modes d'action des agents extincteurs",
+   "sousThemeNum": "5",
+   "numero": "32",
+   "question": "Pour qu'un feu soit inhibé, il faut ?",
+   "reponses": [
+    "disperser le combustible",
+    "refroidir le combustible",
+    "arroser les flammes",
+    "utiliser un RIA",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    4
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 381,
+    "bonnesBrut": "5",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "feu-33",
+   "theme": "Feu",
+   "sousTheme": "Les agents extincteurs, modes d'action des agents extincteurs",
+   "sousThemeNum": "5",
+   "numero": "33",
+   "question": "Quels sont les agents d'extinction contenus dans les extincteurs portatifs ?",
+   "reponses": [
+    "la mousse",
+    "l'eau",
+    "le CO2",
+    "le halon",
+    "l'azote",
+    "la poudre",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    1,
+    2,
+    5
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 393,
+    "bonnesBrut": "2 3 6",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "feu-34",
+   "theme": "Feu",
+   "sousTheme": "Les agents extincteurs, modes d'action des agents extincteurs",
+   "sousThemeNum": "5",
+   "numero": "34",
+   "question": "Pour éteindre un feu dans une armoire électrique, l'agent extincteur le plus efficace est ?",
+   "reponses": [
+    "l'eau",
+    "l'eau avec additif",
+    "Le carbone",
+    "l'azote",
+    "le dioxyde de carbone",
+    "le sable",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    4
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 405,
+    "bonnesBrut": "5",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "erp-01",
+   "theme": "ERP",
+   "sousTheme": "L'éclairage de sécurité",
+   "sousThemeNum": "6",
+   "numero": "1",
+   "question": "Que comprend l'éclairage de sécurité?",
+   "reponses": [
+    "éclairage de remplacement et éclairage normal",
+    "éclairage de sécurité et éclairage d'ambiance",
+    "éclairage d'évacuation et éclairage de remplacement",
+    "éclairage d'ambiance et d'anti-panique",
+    "éclairage d'évacuation et éclairage d'ambiance ou d'anti-panique",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    4
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 8,
+    "bonnesBrut": "5",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "erp-02",
+   "theme": "ERP",
+   "sousTheme": "L'éclairage de sécurité",
+   "sousThemeNum": "6",
+   "numero": "2",
+   "question": "Dans un ERP, quelle doit être la durée minimum de fonctionnement d'un B.A.E.S ?",
+   "reponses": [
+    "30 minutes",
+    "1 heure",
+    "2 heures",
+    "En fonction de la catégorie de l'E.R.P",
+    "En fonction du type d'E.R.P",
+    "Aucune des réponses précédentes"
+   ],
+   "correctes": [
+    1
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 20,
+    "bonnesBrut": "2",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "erp-03",
+   "theme": "ERP",
+   "sousTheme": "L'éclairage de sécurité",
+   "sousThemeNum": "6",
+   "numero": "3",
+   "question": "L'éclairage de sécurité comprend l'éclairage :",
+   "reponses": [
+    "D'évacuation",
+    "Normal",
+    "De remplacement",
+    "Anti-panique",
+    "D'incendie",
+    "Public",
+    "Aucune des réponses précédentes"
+   ],
+   "correctes": [
+    0,
+    3
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 32,
+    "bonnesBrut": "1 4",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "erp-04",
+   "theme": "ERP",
+   "sousTheme": "Textes et therminologie",
+   "sousThemeNum": "7",
+   "numero": "4",
+   "question": "Sur une porte coupe-feu que puis-je trouver comme indication :",
+   "reponses": [
+    "Porte coupe-feu à ouverture automatique",
+    "Porte coupe-feu à maintenir ouverte",
+    "Porte coupe-feu à maintenir fermée",
+    "Porte coupe-feu - Ne mettez pas d'obstacle à la fermeture",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    2,
+    3
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 44,
+    "bonnesBrut": "3 4",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "erp-05",
+   "theme": "ERP",
+   "sousTheme": "Le désenfumage",
+   "sousThemeNum": "5",
+   "numero": "5",
+   "question": "Le désenfumage a pour but de :",
+   "reponses": [
+    "faciliter l'évacuation du public",
+    "faciliter l'interdiction de fumer",
+    "faciliter l'intervention des secours",
+    "refroidir les locaux",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    0,
+    2
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 56,
+    "bonnesBrut": "1 3",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "erp-06",
+   "theme": "ERP",
+   "sousTheme": "Le désenfumage",
+   "sousThemeNum": "5",
+   "numero": "6",
+   "question": "Les méthodes de désenfumage d'un ERP peuvent-être :",
+   "reponses": [
+    "naturel/naturel",
+    "mécanique/dynamique",
+    "naturel/mécanique",
+    "naturel/statique",
+    "mécanique/mécanique",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    0,
+    2,
+    4
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 68,
+    "bonnesBrut": "1 3 5",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "erp-07",
+   "theme": "ERP",
+   "sousTheme": "Principes généraux",
+   "sousThemeNum": "1",
+   "numero": "7",
+   "question": "En ERP, donnez les principales régles pour le revêtement des escaliers encloisonnés ?",
+   "reponses": [
+    "M1 pour les murs",
+    "M2 pour le sol",
+    "M3 pour le plafond",
+    "M4 pour le sol",
+    "M1 pour le plafond",
+    "M3 pour le sol",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    0,
+    4,
+    5
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 80,
+    "bonnesBrut": "1 5 6",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "erp-08",
+   "theme": "ERP",
+   "sousTheme": "Principes généraux",
+   "sousThemeNum": "1",
+   "numero": "8",
+   "question": "Quelles sont les principes généraux de sécurité en ERP ?",
+   "reponses": [
+    "assurer la sauvegarde des biens",
+    "permettre une évacuation rapide et sûre des occupants",
+    "gérer le sinistre à la place des secours extérieurs",
+    "limiter la propagation du feu",
+    "faciliter l'intervention des secours",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    1,
+    3,
+    4
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 92,
+    "bonnesBrut": "2 4 5",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "erp-09",
+   "theme": "ERP",
+   "sousTheme": "Le désenfumage",
+   "sousThemeNum": "5",
+   "numero": "9",
+   "question": "Dans un ERP, un escalier encloisonné posséde un désenfumage :",
+   "reponses": [
+    "Mécanique",
+    "Naturel",
+    "Automatique",
+    "Volumétrique",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    1
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 104,
+    "bonnesBrut": "2",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "erp-10",
+   "theme": "ERP",
+   "sousTheme": "Desserte des bâtiments",
+   "sousThemeNum": "3",
+   "numero": "10",
+   "question": "Quelle est l'utilité des baies accessibles ?",
+   "reponses": [
+    "A l'intervention des équipes de sécurité",
+    "A l'intervention des services de secours",
+    "A l'évacuation normale du public",
+    "A faciliter le nettoyage",
+    "A permettre la ventilation",
+    "Aucune des réponses précédentes"
+   ],
+   "correctes": [
+    1
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 116,
+    "bonnesBrut": "2",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "erp-11",
+   "theme": "ERP",
+   "sousTheme": "Le désenfumage",
+   "sousThemeNum": "5",
+   "numero": "11",
+   "question": "En ERP, où peut-on trouver le dispositif de commande manuelle du désenfumage naturel d'un escalier encloisonné ?",
+   "reponses": [
+    "Au P.C Sécurité",
+    "En bas de l'escalier",
+    "Dans les circulations horizontales communes",
+    "A tous les niveaux",
+    "Aucune des réponses précédentes"
+   ],
+   "correctes": [
+    1
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 128,
+    "bonnesBrut": "2",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "erp-12",
+   "theme": "ERP",
+   "sousTheme": "Distribution intérieure, classement des locaux",
+   "sousThemeNum": "2",
+   "numero": "12",
+   "question": "En E.R.P les locaux sont répartis en locaux à risques :",
+   "reponses": [
+    "Normaux",
+    "Courants",
+    "Moyens",
+    "Importants",
+    "Dangereux",
+    "Aucune des réponses précédentes"
+   ],
+   "correctes": [
+    1,
+    2,
+    3
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 140,
+    "bonnesBrut": "2 3 4",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "erp-13",
+   "theme": "ERP",
+   "sousTheme": "Desserte des bâtiments",
+   "sousThemeNum": "3",
+   "numero": "13",
+   "question": "Comment s'appelle la voie permettant aux véhicules de secours d'accéder au bâtiment ?",
+   "reponses": [
+    "Voie principale",
+    "Voie secondaire",
+    "Voie intérieure",
+    "Voie lactée",
+    "Voie engins",
+    "Aucune des réponses précédentes"
+   ],
+   "correctes": [
+    4
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 152,
+    "bonnesBrut": "5",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "erp-14",
+   "theme": "ERP",
+   "sousTheme": "Evacuation (dégagements, balisage, …)",
+   "sousThemeNum": "4",
+   "numero": "14",
+   "question": "Quelle est la largeur d'une circulation d'une Unité de Passage (UP) ?",
+   "reponses": [
+    "0,6 m",
+    "0,9 m",
+    "1,20 m",
+    "1,40 m",
+    "1,80 m",
+    "Aucune des réponses précédentes"
+   ],
+   "correctes": [
+    1
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 164,
+    "bonnesBrut": "2",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "erp-15",
+   "theme": "ERP",
+   "sousTheme": "Evacuation (dégagements, balisage, …)",
+   "sousThemeNum": "4",
+   "numero": "15",
+   "question": "Quelle est la largeur d'une circulation de deux Unités de Passage (UP) ?",
+   "reponses": [
+    "0,6 m",
+    "0,9 m",
+    "1,20 m",
+    "1,40 m",
+    "1,80 m",
+    "Aucune des réponses précédentes"
+   ],
+   "correctes": [
+    3
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 176,
+    "bonnesBrut": "4",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "erp-16",
+   "theme": "ERP",
+   "sousTheme": "Evacuation (dégagements, balisage, …)",
+   "sousThemeNum": "4",
+   "numero": "16",
+   "question": "Quelle est la largeur type de l'Unité de Passage (UP) ?",
+   "reponses": [
+    "0,6 m",
+    "0,9 m",
+    "1,20 m",
+    "1,40 m",
+    "1,80 m",
+    "Aucune des réponses précédentes"
+   ],
+   "correctes": [
+    0
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 188,
+    "bonnesBrut": "1",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "erp-17",
+   "theme": "ERP",
+   "sousTheme": "Evacuation (dégagements, balisage, …)",
+   "sousThemeNum": "4",
+   "numero": "17",
+   "question": "On trouve des dégagements :",
+   "reponses": [
+    "Elémentaires",
+    "Accessoires",
+    "Supplémentaires",
+    "Complémentaires",
+    "Normaux",
+    "Sédentaires",
+    "Aucune des réponses précédentes"
+   ],
+   "correctes": [
+    1,
+    2,
+    4
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 200,
+    "bonnesBrut": "2 3 5",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "erp-18",
+   "theme": "ERP",
+   "sousTheme": "Distribution intérieure, classement des locaux",
+   "sousThemeNum": "2",
+   "numero": "18",
+   "question": "Quelles sont les différentes conceptions de distribution intérieure des locaux dans les E.R.P",
+   "reponses": [
+    "Cloisonnement traditionnel",
+    "Cloisonnement moderne",
+    "Compartiment",
+    "Secteurs",
+    "Zones",
+    "Aucune des réponses précédentes"
+   ],
+   "correctes": [
+    0,
+    2,
+    3
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 212,
+    "bonnesBrut": "1 3 4",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "erp-19",
+   "theme": "ERP",
+   "sousTheme": "Desserte des bâtiments",
+   "sousThemeNum": "3",
+   "numero": "19",
+   "question": "Un espace libre est un espace permettant :",
+   "reponses": [
+    "Aux véhicules du public de stationner librement",
+    "Au public d'accéder librement à l'ERP",
+    "Aux pompiers d'accéder à l'établissement",
+    "Aux véhicules de livraisons de stationner librement",
+    "Aucune des réponses précédentes"
+   ],
+   "correctes": [
+    2
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 224,
+    "bonnesBrut": "3",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "erp-20",
+   "theme": "ERP",
+   "sousTheme": "Principes généraux",
+   "sousThemeNum": "1",
+   "numero": "20",
+   "question": "Un escalier encloisonné est un escalier :",
+   "reponses": [
+    "Protégé",
+    "A l'air libre",
+    "Mis à l'abri des fumées",
+    "Désenfumé",
+    "Monumental",
+    "Aucune des réponses précédentes"
+   ],
+   "correctes": [
+    0,
+    2,
+    3
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 236,
+    "bonnesBrut": "1 3 4",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "erp-21",
+   "theme": "ERP",
+   "sousTheme": "Principes généraux",
+   "sousThemeNum": "1",
+   "numero": "21",
+   "question": "En régle générale, un ERP est considéré comme isolé s'il est situé à une distance minimum de :",
+   "reponses": [
+    "1 mètre du tiers",
+    "2 mètres du tiers",
+    "3 mètres du tiers",
+    "8 mètres du tiers",
+    "Aucune des réponses précédentes"
+   ],
+   "correctes": [
+    3
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 248,
+    "bonnesBrut": "4",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "erp-22",
+   "theme": "ERP",
+   "sousTheme": "Textes et therminologie",
+   "sousThemeNum": "7",
+   "numero": "22",
+   "question": "Quel règlement de sécurité incendie est applicable aux E.R.P. du 1er groupe ?",
+   "reponses": [
+    "L'arrêté du 08 mai 1968 modifié",
+    "L'arrêté du 18 octobre 1977 modifié",
+    "L'arrêté du 25 juin 1980 modifié",
+    "L'arrêté du 02 mai 2005 modifié",
+    "L'Arrêté du 23 août 2008 modifié",
+    "Aucune des réponses précédentes"
+   ],
+   "correctes": [
+    2
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 260,
+    "bonnesBrut": "3",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "erp-23",
+   "theme": "ERP",
+   "sousTheme": "Textes et therminologie",
+   "sousThemeNum": "7",
+   "numero": "23",
+   "question": "Un exutoire de fumée est",
+   "reponses": [
+    "Un volume fermé servant au passage d'un fluide déterminé",
+    "Un volume situé en sous face d'un plancher haut",
+    "Un dispositif d'évacuation des fumées situé en toiture",
+    "Un dispositif d'évacuation des fumées situé en façade",
+    "Aucune des réponses précédentes"
+   ],
+   "correctes": [
+    2
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 272,
+    "bonnesBrut": "3",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "erp-24",
+   "theme": "ERP",
+   "sousTheme": "Textes et therminologie",
+   "sousThemeNum": "7",
+   "numero": "24",
+   "question": "Une gaine est :",
+   "reponses": [
+    "Un volume fermé servant au passage d'un fluide déterminé",
+    "Un volume fermé généralement accessible et renfermant un ou plusieurs conduits",
+    "Un dispositif d'évacuation des fumées situé en façade",
+    "Un dispositif d'accès mobile fermé en position normale",
+    "Aucune des réponses précédentes"
+   ],
+   "correctes": [
+    1
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 284,
+    "bonnesBrut": "2",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "erp-25",
+   "theme": "ERP",
+   "sousTheme": "Textes et therminologie",
+   "sousThemeNum": "7",
+   "numero": "25",
+   "question": "Un conduit est",
+   "reponses": [
+    "Un volume fermé servant au passage d'un fluide déterminé",
+    "Un volume fermé généralement accessible et renfermant un ou plusieurs conduits",
+    "Un dispositif d'évacuation des fumées situé en façade",
+    "Un dispositif d'accès mobile fermé en position normale",
+    "Aucune des réponses précédentes"
+   ],
+   "correctes": [
+    0
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 296,
+    "bonnesBrut": "1",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "erp-26",
+   "theme": "ERP",
+   "sousTheme": "Textes et therminologie",
+   "sousThemeNum": "7",
+   "numero": "26",
+   "question": "Un clapet coupe-feu est",
+   "reponses": [
+    "Un volume fermé servant au passage d'un fluide déterminé",
+    "Un volume fermé généralement accessible et renfermant un ou plusieurs conduits",
+    "Un dispositif actionné de sécurité destiné au compartimentage",
+    "Un dispositif d'évacuation des fumées situé en toiture",
+    "Aucune des réponses précédentes"
+   ],
+   "correctes": [
+    2
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 308,
+    "bonnesBrut": "3",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "erp-27",
+   "theme": "ERP",
+   "sousTheme": "Distribution intérieure, classement des locaux",
+   "sousThemeNum": "2",
+   "numero": "27",
+   "question": "En ERP, un local poubelle est un local",
+   "reponses": [
+    "A risques courants",
+    "A risques faibles",
+    "A risques particuliers",
+    "A risques ciblés",
+    "Aucune des réponses précédentes"
+   ],
+   "correctes": [
+    2
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 320,
+    "bonnesBrut": "3",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "erp-28",
+   "theme": "ERP",
+   "sousTheme": "",
+   "sousThemeNum": "",
+   "numero": "28",
+   "question": "Un dégagement peut être :",
+   "reponses": [
+    "Une porte",
+    "Un escalier",
+    "Une sortie",
+    "Une circulation horizontale",
+    "Aucune des réponses précédentes"
+   ],
+   "correctes": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 332,
+    "bonnesBrut": "1 2 3 4",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "classement-erp-01",
+   "theme": "Classement ERP",
+   "sousTheme": "Etablissements installés dans un bâtiment",
+   "sousThemeNum": "2",
+   "numero": "1",
+   "question": "Une cafétéria est classée en type :",
+   "reponses": [
+    "L",
+    "M",
+    "N",
+    "O",
+    "P",
+    "Aucune des réponses précédentes"
+   ],
+   "correctes": [
+    2
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 4,
+    "bonnesBrut": "3",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "classement-erp-02",
+   "theme": "Classement ERP",
+   "sousTheme": "Types et catégorie",
+   "sousThemeNum": "1",
+   "numero": "2",
+   "question": "Les ERP sont classés par catégorie en fonction :",
+   "reponses": [
+    "du nombre de personnes admises",
+    "du nombre d'étages",
+    "du nombre de locaux",
+    "du nombre de sorties",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    0
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 16,
+    "bonnesBrut": "1",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "classement-erp-03",
+   "theme": "Classement ERP",
+   "sousTheme": "Types et catégorie",
+   "sousThemeNum": "1",
+   "numero": "3",
+   "question": "Les E.R.P sont classés en fonction ?",
+   "reponses": [
+    "De la nature du bâtiment et du risque maximal admissible",
+    "De la nature du bâtiment et du risque minimal admissible",
+    "De la nature de l'activité et de l'effectif maximal admissible",
+    "De la nature de l'activité et de l'effectif minimal admissible",
+    "Aucune des réponses précédentes"
+   ],
+   "correctes": [
+    2
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 28,
+    "bonnesBrut": "3",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "classement-erp-04",
+   "theme": "Classement ERP",
+   "sousTheme": "Types et catégorie",
+   "sousThemeNum": "1",
+   "numero": "4",
+   "question": "Parmi les établissements suivants, lesquels sont des ERP ?",
+   "reponses": [
+    "Un train de voyageur",
+    "Un parc d'exposition",
+    "Une salle de musique",
+    "Un dépôt de gaz",
+    "Une menuiserie",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    1,
+    2
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 40,
+    "bonnesBrut": "2 3",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "classement-erp-05",
+   "theme": "Classement ERP",
+   "sousTheme": "Etablissements spéciaux",
+   "sousThemeNum": "3",
+   "numero": "5",
+   "question": "Quel établissement suivant est classé en type OA ?",
+   "reponses": [
+    "Un hôtel habité",
+    "Un hôtel d'altitude",
+    "Une habitation occupée",
+    "Un organisme agréé",
+    "Aucune des réponses précédentes"
+   ],
+   "correctes": [
+    1
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 52,
+    "bonnesBrut": "2",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "classement-erp-06",
+   "theme": "Classement ERP",
+   "sousTheme": "Types et catégorie",
+   "sousThemeNum": "1",
+   "numero": "6",
+   "question": "Une maison d'accueil pour handicapés pouvant recevoir 308 personnes est classée :",
+   "reponses": [
+    "Type J",
+    "Type U",
+    "Type R",
+    "2ème catégorie",
+    "3ème catégorie",
+    "4ème catégorie",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    0,
+    4
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 64,
+    "bonnesBrut": "1 5",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "classement-erp-07",
+   "theme": "Classement ERP",
+   "sousTheme": "Types et catégorie",
+   "sousThemeNum": "1",
+   "numero": "7",
+   "question": "Un cinéma pouvant recevoir 701 personnes est classé :",
+   "reponses": [
+    "Type L",
+    "Type M",
+    "Type N",
+    "1ère catégorie",
+    "2ème catégorie",
+    "3ème catégorie",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    0,
+    4
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 76,
+    "bonnesBrut": "1 5",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "classement-erp-08",
+   "theme": "Classement ERP",
+   "sousTheme": "Etablissements spéciaux",
+   "sousThemeNum": "3",
+   "numero": "8",
+   "question": "Qu'est ce qu'un établissement de type PA",
+   "reponses": [
+    "Un parc automobile",
+    "Un stand de tir",
+    "Un centre de formation professionnel pour adultes",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    3
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 88,
+    "bonnesBrut": "4",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "classement-erp-09",
+   "theme": "Classement ERP",
+   "sousTheme": "Etablissements installés dans un bâtiment",
+   "sousThemeNum": "2",
+   "numero": "9",
+   "question": "Quel établissement suivant est classé en type T ?",
+   "reponses": [
+    "Un musée",
+    "Un immeuble de bureaux",
+    "Un établissement d'enseignement technique",
+    "Un parc d'exposition",
+    "Aucune des réponses précédentes"
+   ],
+   "correctes": [
+    3
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 100,
+    "bonnesBrut": "4",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "classement-erp-10",
+   "theme": "Classement ERP",
+   "sousTheme": "Etablissements spéciaux",
+   "sousThemeNum": "3",
+   "numero": "10",
+   "question": "Quel établissement suivant est classé en type EF ?",
+   "reponses": [
+    "Un établissement ferroviaire",
+    "Un établissement flottant",
+    "Un établissement fermé",
+    "Un établissement familial",
+    "Aucune des réponses précédentes"
+   ],
+   "correctes": [
+    1
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 112,
+    "bonnesBrut": "2",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "classement-igh-01",
+   "theme": "Classement IGH",
+   "sousTheme": "Autres",
+   "sousThemeNum": "2",
+   "numero": "1",
+   "question": "Pour être classé IGH, l'immeuble doit obligatoirement recevoir du public",
+   "reponses": [
+    "oui",
+    "non",
+    "cela dépend de la commission de sécurité compétente",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    1
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 4,
+    "bonnesBrut": "2",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "classement-igh-02",
+   "theme": "Classement IGH",
+   "sousTheme": "Types",
+   "sousThemeNum": "1",
+   "numero": "2",
+   "question": "Qu'est-ce qu'un GH Z ?",
+   "reponses": [
+    "Un IGH à usage d'habitation",
+    "Un IGH à usage de bureaux",
+    "Un IGH à usage mixte",
+    "Un IGH à usage d'archives",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    2
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 16,
+    "bonnesBrut": "3",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "classement-igh-03",
+   "theme": "Classement IGH",
+   "sousTheme": "Types",
+   "sousThemeNum": "1",
+   "numero": "3",
+   "question": "Qu'est-ce qu'un GH S ?",
+   "reponses": [
+    "Un IGH à usage mixte",
+    "Un IGH d'enseignement",
+    "Un IGH d'habitation",
+    "Un IGH d'archives",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    3
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 28,
+    "bonnesBrut": "4",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "classement-igh-04",
+   "theme": "Classement IGH",
+   "sousTheme": "Types",
+   "sousThemeNum": "1",
+   "numero": "4",
+   "question": "Qu'est-ce qu'un GH A ?",
+   "reponses": [
+    "Un IGH d'habitation",
+    "Un IGH de bureaux",
+    "Un IGH hôtelier",
+    "Un IGH hospitalier",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    0
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 40,
+    "bonnesBrut": "1",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "classement-igh-05",
+   "theme": "Classement IGH",
+   "sousTheme": "Autres",
+   "sousThemeNum": "2",
+   "numero": "5",
+   "question": "Est considéré comme IGH tout bâtiment dont le plancher bas du dernier niveau est à plus de :",
+   "reponses": [
+    "50 mètres pour les immeuble à usage d'habitation",
+    "28 mètres pour les immeubles sauf ceux à usage d'habitation",
+    "28 mètres pour les immeubles à usage d'habitation",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    0,
+    1
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 52,
+    "bonnesBrut": "1 2",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "classement-igh-06",
+   "theme": "Classement IGH",
+   "sousTheme": "Types",
+   "sousThemeNum": "1",
+   "numero": "6",
+   "question": "Un IGH à usage sanitaire est classé ?",
+   "reponses": [
+    "GH A",
+    "GH W",
+    "GH U",
+    "GH S",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    2
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 64,
+    "bonnesBrut": "3",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "classement-igh-07",
+   "theme": "Classement IGH",
+   "sousTheme": "Types",
+   "sousThemeNum": "1",
+   "numero": "7",
+   "question": "Un immeuble à usage de bureau dont le plancher bas du dernier niveau est situé à 18 métres de hauteur sera classé :",
+   "reponses": [
+    "GH U",
+    "GH W1",
+    "GH W2",
+    "GH Z",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    4
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 76,
+    "bonnesBrut": "5",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "classement-igh-08",
+   "theme": "Classement IGH",
+   "sousTheme": "",
+   "sousThemeNum": "",
+   "numero": "8",
+   "question": "Le classement d'un bâtiment en immeuble de grande hauteur est déterminé d'après :",
+   "reponses": [
+    "La catégorie de l'établissement",
+    "La surface accessible au public",
+    "La hauteur du plancher bas du dernier niveau",
+    "La commission de sécurité compétente",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    2
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 88,
+    "bonnesBrut": "3",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "classement-igh-09",
+   "theme": "Classement IGH",
+   "sousTheme": "",
+   "sousThemeNum": "",
+   "numero": "9",
+   "question": "Pour qu'il soit classé \"immeuble de très grande hauteur\" la hauteur du bâtiment doit être supérieure à :",
+   "reponses": [
+    "50 m",
+    "100 m",
+    "200 m",
+    "Ce classement est défini uniquement par la commission de sécurité compétente",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    2
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 98,
+    "bonnesBrut": "3",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "classement-igh-10",
+   "theme": "Classement IGH",
+   "sousTheme": "",
+   "sousThemeNum": "",
+   "numero": "10",
+   "question": "Les IGH à usage de bureaux sont classés de la façon suivante :",
+   "reponses": [
+    "GHZ",
+    "GHR",
+    "GHW1",
+    "GHW2",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    2,
+    3
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 108,
+    "bonnesBrut": "3 4",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "igh-01",
+   "theme": "IGH",
+   "sousTheme": "Construction",
+   "sousThemeNum": "1",
+   "numero": "1",
+   "question": "Un compartiment en IGH doit respecter les caractéristiques suivantes :",
+   "reponses": [
+    "longueur 75 m maxi",
+    "longueur 60 m maxi",
+    "surface 2500 m2 maxi",
+    "surface 2000 m2 maxi",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    0,
+    2
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 6,
+    "bonnesBrut": "1 3",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "igh-02",
+   "theme": "IGH",
+   "sousTheme": "Construction",
+   "sousThemeNum": "1",
+   "numero": "2",
+   "question": "En IGH, chaque compartiment doit avoir un degré d'isolement :",
+   "reponses": [
+    "pare-flammes 2h00 ou RE 120",
+    "Coupe-feu 1h00 ou REI 60",
+    "pare-flammes 1h00 ou RE 60",
+    "coupe-feu 2h00 ou REI 120",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    3
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 18,
+    "bonnesBrut": "4",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "igh-03",
+   "theme": "IGH",
+   "sousTheme": "Construction",
+   "sousThemeNum": "1",
+   "numero": "3",
+   "question": "En régle générale, dans un IGH, un compartiment doit comporter au moins :",
+   "reponses": [
+    "1 escalier protégé",
+    "2 escaliers protégés",
+    "3 escaliers protégés",
+    "le nombre d'escalier dépend de la commission de sécurité compétente",
+    "autant d'escaliers que d'ascenseurs",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    1
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 30,
+    "bonnesBrut": "2",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "igh-04",
+   "theme": "IGH",
+   "sousTheme": "Désenfumage",
+   "sousThemeNum": "3",
+   "numero": "4",
+   "question": "Où trouve-t-on les ouvrants de désenfumage de secours dans les IGH ?",
+   "reponses": [
+    "Dans chaque local",
+    "Sur les façades",
+    "A chaque niveau dans les sas",
+    "A chaque niveau dans les escaliers",
+    "En toiture",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    1
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 42,
+    "bonnesBrut": "2",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "igh-05",
+   "theme": "IGH",
+   "sousTheme": "Désenfumage",
+   "sousThemeNum": "3",
+   "numero": "5",
+   "question": "Combien de solutions de désenfumage sont expliquées dans le règlement de sécurité relatif aux IGH ?",
+   "reponses": [
+    "1 solution",
+    "2 solutions",
+    "4 solutions",
+    "5 solutions",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    1
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 54,
+    "bonnesBrut": "2",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "igh-06",
+   "theme": "IGH",
+   "sousTheme": "Désenfumage",
+   "sousThemeNum": "3",
+   "numero": "6",
+   "question": "En I.G.H, où trouve t'on le dispositif de commande de désenfumage de secours des escaliers ?",
+   "reponses": [
+    "Près des moteurs de désenfumage",
+    "Dans les circulations horizontales communes",
+    "Au P.C.S",
+    "Il n'y en a pas",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    2
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 66,
+    "bonnesBrut": "3",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "igh-07",
+   "theme": "IGH",
+   "sousTheme": "Moyens de secours spécifiques",
+   "sousThemeNum": "4",
+   "numero": "7",
+   "question": "Quel est le moyen d'alerte externe en G.H.U. ?",
+   "reponses": [
+    "Un téléphone portable",
+    "Un téléphone urbain",
+    "Une ligne directe",
+    "Un poste portatif",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    2
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 78,
+    "bonnesBrut": "3",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "igh-08",
+   "theme": "IGH",
+   "sousTheme": "Construction",
+   "sousThemeNum": "1",
+   "numero": "8",
+   "question": "Quelle est la distance du volume de protection autour d'un IGH ?",
+   "reponses": [
+    "5 mètres",
+    "8 mètres",
+    "10 mètres",
+    "cela dépend de la hauteur de l'immeuble",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    1
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 90,
+    "bonnesBrut": "2",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "igh-09",
+   "theme": "IGH",
+   "sousTheme": "Moyens de secours spécifiques",
+   "sousThemeNum": "4",
+   "numero": "9",
+   "question": "En I.G.H, quelles fonctions comporte la mise en sécurité ?",
+   "reponses": [
+    "Alerte des secours publics",
+    "Rappel des ascenseurs prioritaires",
+    "Compartimentage",
+    "Désenfumage",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    2,
+    3
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 102,
+    "bonnesBrut": "3 4",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "igh-10",
+   "theme": "IGH",
+   "sousTheme": "Moyens de secours spécifiques",
+   "sousThemeNum": "4",
+   "numero": "10",
+   "question": "Où sont implantées les colonnes sèches dans un I.G.H ?",
+   "reponses": [
+    "Dans les locaux communs",
+    "Dans les circulations horizontales communes",
+    "Dans les escaliers de secours",
+    "Dans les dispositifs d'intercommunication desservant les escaliers",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    3
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 114,
+    "bonnesBrut": "4",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "igh-11",
+   "theme": "IGH",
+   "sousTheme": "Construction",
+   "sousThemeNum": "1",
+   "numero": "11",
+   "question": "La stabilité au feu d'un I.G.H est, au minimum de",
+   "reponses": [
+    "1 heure",
+    "2 heures",
+    "4 heures",
+    "6 heures",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    1
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 126,
+    "bonnesBrut": "2",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "igh-12",
+   "theme": "IGH",
+   "sousTheme": "Construction",
+   "sousThemeNum": "1",
+   "numero": "12",
+   "question": "Dans les IGH comment est assurée la communication entre un compartiment et un escalier ?",
+   "reponses": [
+    "Par un dispositif d'ouverture asservi à la D.A.I.",
+    "Par un dispositif d'ouverture automatique",
+    "Par un dispositif d'intercommunication",
+    "par un dispositif de contrôle d'accès",
+    "Aucune des réponses précédentes"
+   ],
+   "correctes": [
+    2
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 138,
+    "bonnesBrut": "3",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "igh-13",
+   "theme": "IGH",
+   "sousTheme": "Moyens de secours spécifiques",
+   "sousThemeNum": "4",
+   "numero": "13",
+   "question": "A partir de quelle hauteur un I.G.H doit il être équipé de colonnes humides ?",
+   "reponses": [
+    "plus de 18 mètres",
+    "plus de 28 mètres",
+    "plus de 50 mètres",
+    "Tout le temps",
+    "Suivant décision de la C.C.D.S.A",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    2
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 150,
+    "bonnesBrut": "3",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "igh-14",
+   "theme": "IGH",
+   "sousTheme": "Moyens de secours spécifiques",
+   "sousThemeNum": "4",
+   "numero": "14",
+   "question": "Dans un I.G.H, l'alerte exterieure consiste à :",
+   "reponses": [
+    "Demander l'intervention du service de sécurité",
+    "Demander l'intervention des services publics de secours",
+    "Attirer l'attention de sa hiérarchie",
+    "Prévenir les occupants d'un compartiment d'évacuer",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    1
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 162,
+    "bonnesBrut": "2",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "igh-15",
+   "theme": "IGH",
+   "sousTheme": "Moyens de secours spécifiques",
+   "sousThemeNum": "4",
+   "numero": "15",
+   "question": "Dans un I.G.H, l'alerte interne consiste à :",
+   "reponses": [
+    "Demander l'intervention du service de sécurité",
+    "Demander l'intervention des services publics de secours",
+    "Attirer l'attention de sa hiérarchie",
+    "Prévenir les occupants d'un compartiment d'évacuer",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    0
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 174,
+    "bonnesBrut": "1",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "igh-16",
+   "theme": "IGH",
+   "sousTheme": "Moyens de secours spécifiques",
+   "sousThemeNum": "4",
+   "numero": "16",
+   "question": "Quelle doit être, en I.G.H, l'autonomie d'un groupe moteur thermique générateur ?",
+   "reponses": [
+    "6 heures",
+    "12 heures",
+    "24 heures",
+    "36 heures",
+    "Pendant toute la durée de la coupure",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    3
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 186,
+    "bonnesBrut": "4",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "igh-17",
+   "theme": "IGH",
+   "sousTheme": "Autres",
+   "sousThemeNum": "5",
+   "numero": "17",
+   "question": "Quelle inscription peut-on lire sur les portes des dispositifs d'intercommunication desservant les escaliers des IGH ?",
+   "reponses": [
+    "Porte coupe-feu à fermeture automatique",
+    "Porte coupe-feu à maintenir ouverte",
+    "Porte coupe-feu à maintenir fermée",
+    "Porte coupe-feu",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    2
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 198,
+    "bonnesBrut": "3",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "igh-18",
+   "theme": "IGH",
+   "sousTheme": "Autres",
+   "sousThemeNum": "5",
+   "numero": "18",
+   "question": "Quel est le principe fondamental de sécurité en IGH ?",
+   "reponses": [
+    "L'évacuation générale",
+    "Le désenfumage",
+    "L'extinction automatique",
+    "Le compartimentage",
+    "Aucune des réponses précédentes"
+   ],
+   "correctes": [
+    3
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 210,
+    "bonnesBrut": "4",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "igh-19",
+   "theme": "IGH",
+   "sousTheme": "Evacuation",
+   "sousThemeNum": "2",
+   "numero": "19",
+   "question": "En IGH, la sensibilisation d'un D.A.I dans une circulation horizontale commune entraine :",
+   "reponses": [
+    "l'évacuation du compartiment sinistré et des compartiments adjacents",
+    "l'évacuation générale du bâtiment",
+    "l'évacuation du compartiment sinistré",
+    "uniquement l'alarme restreinte au P.C.S.",
+    "Aucune des réponses précédentes"
+   ],
+   "correctes": [
+    2
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 222,
+    "bonnesBrut": "3",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "igh-20",
+   "theme": "IGH",
+   "sousTheme": "Evacuation",
+   "sousThemeNum": "2",
+   "numero": "20",
+   "question": "En IGH, que se passe t-il lorsque un D.A.I est sensibilisé dans une circulation horizontale commune ?",
+   "reponses": [
+    "il ne se passe rien",
+    "diffusion d'un message pré enregistré",
+    "diffusion de l'alarme générale sonore dans tout le bâtiment",
+    "diffusion de l'alarme générale sonore dans le compartiment sinistré",
+    "aucune réponse précédente"
+   ],
+   "correctes": [
+    3
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 234,
+    "bonnesBrut": "4",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "igh-21",
+   "theme": "IGH",
+   "sousTheme": "Désenfumage",
+   "sousThemeNum": "3",
+   "numero": "21",
+   "question": "En IGH, des fumées envahissent tout un compartiment. Dans un premier temps, vous devez faire évacuer :",
+   "reponses": [
+    "L'ensemble de l'IGH",
+    "Uniquement le compartiment concerné",
+    "l'étage sinistré",
+    "l'étage sinistré et l'étage supérieur",
+    "L'étage sinistré, l'étage supérieur et les 2 étages inférieurs",
+    "Aucune des réponse précédentes."
+   ],
+   "correctes": [
+    1
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 246,
+    "bonnesBrut": "2",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "igh-22",
+   "theme": "IGH",
+   "sousTheme": "",
+   "sousThemeNum": "",
+   "numero": "22",
+   "question": "Quel est le règlement de sécurité incendie applicable aux I.G.H ?",
+   "reponses": [
+    "L'arrêté du 08 mai 1968 modifié",
+    "L'arrêté du 19 octobre 1955 modifié",
+    "L'arrêté du 25 juin 1980 modifié",
+    "L'arrêté du 06 octobre 1962 modifié",
+    "L'arrêté du 08 mai 2005 modifié",
+    "Aucune des réponses précédentes"
+   ],
+   "correctes": [
+    5
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 258,
+    "bonnesBrut": "6",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "igh-23",
+   "theme": "IGH",
+   "sousTheme": "",
+   "sousThemeNum": "",
+   "numero": "23",
+   "question": "Dans les IGH comment est assurée la communication entre deux compartiments sur un même niveau ?",
+   "reponses": [
+    "Par un dispositif d'ouverture asservi à la D.A.I.",
+    "Par un dispositif d'ouverture automatique",
+    "Par un dispositif d'intercommunication mis en surpression",
+    "par un dispositif de contrôle d'accès",
+    "Aucune des réponses précédentes"
+   ],
+   "correctes": [
+    2
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 270,
+    "bonnesBrut": "3",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "igh-24",
+   "theme": "IGH",
+   "sousTheme": "",
+   "sousThemeNum": "",
+   "numero": "24",
+   "question": "A quelle distance maximun un IGH doit-il être implanté d'un centre de secours ?",
+   "reponses": [
+    "500 m",
+    "1000 m",
+    "2000 m",
+    "3000 m",
+    "Aucune des réponses précédentes"
+   ],
+   "correctes": [
+    3
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 280,
+    "bonnesBrut": "4",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "igh-25",
+   "theme": "IGH",
+   "sousTheme": "",
+   "sousThemeNum": "",
+   "numero": "25",
+   "question": "Un poste central de sécurité est obligatoire en IGH ?",
+   "reponses": [
+    "en fonction de l'activité principale",
+    "dans tous les cas",
+    "suivant l'avis de la commission de sécurité compétente",
+    "suivant la volonté de l'exploitant",
+    "Aucune des réponses précédentes"
+   ],
+   "correctes": [
+    1
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 290,
+    "bonnesBrut": "2",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "igh-26",
+   "theme": "IGH",
+   "sousTheme": "",
+   "sousThemeNum": "",
+   "numero": "26",
+   "question": "Dans un ITGH, un système d'extinction automatique à eau de type sprinkleur est :",
+   "reponses": [
+    "obligatoire et doit couvrir l'ensemble de l'immeuble",
+    "obligatoire et doit couvrir uniquement les locaux à risques",
+    "facultatif mais conseillé par les assurances",
+    "facultatif mais conseillé par la commission centrale de sécurité",
+    "Aucune des réponses précédentes"
+   ],
+   "correctes": [
+    0
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 300,
+    "bonnesBrut": "1",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "i-t-01",
+   "theme": "I T",
+   "sousTheme": "Ascenseurs, nacelles",
+   "sousThemeNum": "1",
+   "numero": "1",
+   "question": "Afin d'empêcher les accidents de personnes, quels sont les dispositifs de protection équipant les ascenseurs ?",
+   "reponses": [
+    "Réducteur de vitesse",
+    "Système \"parachute\"",
+    "système E.S.P.",
+    "Système A.B.S.",
+    "Porte palière avec sécurité anti-pincement",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    0,
+    1,
+    4
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 5,
+    "bonnesBrut": "1 2 5",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "i-t-02",
+   "theme": "I T",
+   "sousTheme": "Installations fixes d'extinction automatique",
+   "sousThemeNum": "2",
+   "numero": "2",
+   "question": "Quelle est la caractéristique minimale de la source A d'une installation fixe d'extinction automatique à eau ?",
+   "reponses": [
+    "réserve d'eau illimitée",
+    "réserve d'eau d'une demi heure",
+    "réserve d'eau d'une heure et demie",
+    "Source d'eau potable",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    1
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 17,
+    "bonnesBrut": "2",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "i-t-03",
+   "theme": "I T",
+   "sousTheme": "Installations fixes d'extinction automatique",
+   "sousThemeNum": "2",
+   "numero": "3",
+   "question": "Un poste sprinkleur peut surveiller jusqu'à :",
+   "reponses": [
+    "99 têtes",
+    "500 têtes",
+    "1000 têtes",
+    "10 000 têtes",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    2
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 29,
+    "bonnesBrut": "3",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "i-t-04",
+   "theme": "I T",
+   "sousTheme": "Installations électriques",
+   "sousThemeNum": "3",
+   "numero": "4",
+   "question": "Pour un B.A.E.S équipé du système SATI, un voyant jaune signifie :",
+   "reponses": [
+    "Bloc en bon état",
+    "Défaut",
+    "En cours de charge",
+    "Défaut de position d'attente",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    1
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 41,
+    "bonnesBrut": "2",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "i-t-05",
+   "theme": "I T",
+   "sousTheme": "Installations électriques",
+   "sousThemeNum": "3",
+   "numero": "5",
+   "question": "Le contrôle visuel des B.A.E.S doit se faire chaque ?",
+   "reponses": [
+    "Jour",
+    "Semaine",
+    "Mois",
+    "Semestre",
+    "Année",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    0
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 53,
+    "bonnesBrut": "1",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "i-t-06",
+   "theme": "I T",
+   "sousTheme": "Installations électriques",
+   "sousThemeNum": "3",
+   "numero": "6",
+   "question": "Que signifie le terme \"B.A.E.S.\" ?",
+   "reponses": [
+    "un bloc autonome d'éclairage de sécurité",
+    "un bloc d'alarme et de secours",
+    "un boîtier autonome d'éclairage de secours",
+    "une borne d'appel entre les services",
+    "un boîtier d'alimentation électrique de sécurité",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    0
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 65,
+    "bonnesBrut": "1",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "i-t-07",
+   "theme": "I T",
+   "sousTheme": "Installations fixes d'extinction automatique",
+   "sousThemeNum": "2",
+   "numero": "7",
+   "question": "Quelle est la caractéristique minimale de la source B d'une installation fixe d'extinction automatique à eau ?",
+   "reponses": [
+    "réserve d'eau illimitée",
+    "réserve d'eau d'une demi heure",
+    "réserve d'eau d'une heure et demie",
+    "Source d'eau potable",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    0
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 77,
+    "bonnesBrut": "1",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "i-t-08",
+   "theme": "I T",
+   "sousTheme": "Ascenseurs, nacelles",
+   "sousThemeNum": "1",
+   "numero": "8",
+   "question": "Quels équipements de sécurité peut-on trouver dans une cabine d'ascenseur ?",
+   "reponses": [
+    "un R.I.A",
+    "une sonnerie d'appel",
+    "une trousse de 1er secours",
+    "un éclairage de sécurité",
+    "un cendrier",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    1,
+    3
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 89,
+    "bonnesBrut": "2 4",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "i-t-09",
+   "theme": "I T",
+   "sousTheme": "Ascenseurs, nacelles",
+   "sousThemeNum": "1",
+   "numero": "9",
+   "question": "Quelles vannes d'un poste de contrôle \"SPRINKLEUR\" sont normalement fermées ?",
+   "reponses": [
+    "la vanne d'alimentation et la vanne de vidange",
+    "la vanne d'alimentation et la vanne de cloche",
+    "la vanne de vidange et la vanne d'essai",
+    "la vanne d'essai et la vanne de cloche",
+    "aucune",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    2
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 101,
+    "bonnesBrut": "3",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "i-t-10",
+   "theme": "I T",
+   "sousTheme": "Installations fixes d'extinction automatique",
+   "sousThemeNum": "2",
+   "numero": "10",
+   "question": "Que signifie P.E.M.P",
+   "reponses": [
+    "Personnel en mission prioritaire",
+    "Plate-forme élévatrice mobile de personnel",
+    "Passerelle élévatrice mobile pivotante",
+    "Plan d'évacuation matérialisé permanent",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    1
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 113,
+    "bonnesBrut": "2",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "i-t-11",
+   "theme": "I T",
+   "sousTheme": "Installations électriques",
+   "sousThemeNum": "3",
+   "numero": "11",
+   "question": "Quels sont les dispositifs pouvant constituer une A.E.S ?",
+   "reponses": [
+    "un groupe électrogène",
+    "des batteries d'accumulateurs",
+    "le réseau électrique de distribution publique",
+    "un onduleur",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    0,
+    1
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 125,
+    "bonnesBrut": "1 2",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "i-t-12",
+   "theme": "I T",
+   "sousTheme": "Installations électriques",
+   "sousThemeNum": "3",
+   "numero": "12",
+   "question": "En ERP les batteries d'accumulateurs doivent être capables de secourir :",
+   "reponses": [
+    "le désenfumage",
+    "les ascenseurs",
+    "les systèmes d'alarme et d'alerte",
+    "les escaliers mécaniques",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    2
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 137,
+    "bonnesBrut": "3",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "i-t-13",
+   "theme": "I T",
+   "sousTheme": "Installations électriques",
+   "sousThemeNum": "3",
+   "numero": "13",
+   "question": "Quels sont les différents types d'éclairage susceptibles d'exister dans un E.R.P",
+   "reponses": [
+    "Eclairage normal",
+    "Eclairage de confort",
+    "Eclairage de remplacement",
+    "Eclairage de sécurité",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    0,
+    2,
+    3
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 149,
+    "bonnesBrut": "1 3 4",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "i-t-14",
+   "theme": "I T",
+   "sousTheme": "Installations fixes d'extinction automatique",
+   "sousThemeNum": "2",
+   "numero": "14",
+   "question": "Quel est le rôle d'une Installation Fixe d'Extinction Automatique à Gaz ?",
+   "reponses": [
+    "Extraire les fumées",
+    "Eteindre un incendie à un stade précoce de son développement",
+    "Maintenir une concentration d'agent extincteur pour éviter une ré inflammation",
+    "Evacuer au plus vite l'agent extincteur",
+    "Protéger des locaux",
+    "Aucune des réponses"
+   ],
+   "correctes": [
+    1,
+    2,
+    4
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 161,
+    "bonnesBrut": "2 3 5",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "i-t-15",
+   "theme": "I T",
+   "sousTheme": "Installations fixes d'extinction automatique",
+   "sousThemeNum": "2",
+   "numero": "15",
+   "question": "Quels sont les agents extincteurs rencontrés dans une Installation Fixe d'Extinction Automatique à Gaz",
+   "reponses": [
+    "L'oxygène",
+    "Le dioxyde de carbone",
+    "Les gaz lourds",
+    "Les agents inhibiteurs",
+    "Les gaz inertes",
+    "Aucune des réponses"
+   ],
+   "correctes": [
+    1,
+    3,
+    4
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 173,
+    "bonnesBrut": "2 4 5",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "i-t-16",
+   "theme": "I T",
+   "sousTheme": "Installations fixes d'extinction automatique",
+   "sousThemeNum": "2",
+   "numero": "16",
+   "question": "Quelles sont les principales fonctions d'une Installation Fixe d'Extinction Automatique à Gaz ?",
+   "reponses": [
+    "Détection",
+    "Oxydation",
+    "Emission de l'agent extincteur",
+    "Combustion",
+    "Temporisation",
+    "Stockage de l'agent extincteur",
+    "Aucune des réponses"
+   ],
+   "correctes": [
+    0,
+    2,
+    4,
+    5
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 185,
+    "bonnesBrut": "1 3 5 6",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "i-t-17",
+   "theme": "I T",
+   "sousTheme": "Installations fixes d'extinction automatique",
+   "sousThemeNum": "2",
+   "numero": "17",
+   "question": "Le(s) quel(s) de ces équipements fait (font) partie d'une installation d'extinction automatique à eau ?",
+   "reponses": [
+    "des têtes d'extinction",
+    "un réseau de canalisation",
+    "un poteau d'incendie",
+    "un groupe électrogène",
+    "un poste de contrôle",
+    "un manomètre enregistreur",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    0,
+    1,
+    4,
+    5
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 197,
+    "bonnesBrut": "1 2 5 6",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "i-t-18",
+   "theme": "I T",
+   "sousTheme": "Installations fixes d'extinction automatique",
+   "sousThemeNum": "2",
+   "numero": "18",
+   "question": "La couleur rouge pour une tête à ampoule d'extinction correspond à une température de rupture de :",
+   "reponses": [
+    "57 C°",
+    "68 C°",
+    "79 C°",
+    "90 C°",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    1
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 209,
+    "bonnesBrut": "2",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "i-t-19",
+   "theme": "I T",
+   "sousTheme": "",
+   "sousThemeNum": "",
+   "numero": "19",
+   "question": "L'accés au TGBT est :",
+   "reponses": [
+    "réservé au public",
+    "réservé au public si celui-ci est habilité H0B0",
+    "interdit aux agents SSIAP",
+    "réservé aux personnes qualifiées",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    3
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 221,
+    "bonnesBrut": "4",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "i-t-20",
+   "theme": "I T",
+   "sousTheme": "",
+   "sousThemeNum": "",
+   "numero": "20",
+   "question": "Qu'est-ce qu'un BAPI ?",
+   "reponses": [
+    "une borne aménagée pour l'incendie",
+    "un balisage autonome particulier et indépendant",
+    "bloc autonome portable d'intervention",
+    "bloc autonome portable d'investigation",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    2
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 231,
+    "bonnesBrut": "3",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "i-t-21",
+   "theme": "I T",
+   "sousTheme": "",
+   "sousThemeNum": "",
+   "numero": "21",
+   "question": "Les dispositifs de coupure d'urgence électrique doivent :",
+   "reponses": [
+    "Etre inacessibles au public",
+    "Etre accessibles au public",
+    "Faciles à atteindre par les services de secours",
+    "Inacessibles et autopilotés",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    0,
+    2
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 241,
+    "bonnesBrut": "1 3",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "i-t-22",
+   "theme": "I T",
+   "sousTheme": "",
+   "sousThemeNum": "",
+   "numero": "22",
+   "question": "L'autonomie d'une source de sécurité en ERP doit :",
+   "reponses": [
+    "Etre suffisante pour alimenter la totalité des installations électriques",
+    "Etre suffisante pour alimenter la totalité des installations de sécurité pendant 1h00 minimum",
+    "Etre suffisante pour alimenter la totalité des installations de remplacement pendant 06h00",
+    "Etre définie dans tous les cas par la commission de sécurité compétente",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    1
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 251,
+    "bonnesBrut": "2",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "les-ms-01",
+   "theme": "Les MS",
+   "sousTheme": "Moyens portatifs",
+   "sousThemeNum": "1",
+   "numero": "1",
+   "question": "Quel gaz est contenu dans la cartouche d'un extincteur à pression auxiliaire ?",
+   "reponses": [
+    "de l'oxygène",
+    "du protoxyde d'azote",
+    "du dioxyde de carbone",
+    "du monoxyde de carbone",
+    "du butane",
+    "de l'air comprimé",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    2
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 6,
+    "bonnesBrut": "3",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "les-ms-02",
+   "theme": "Les MS",
+   "sousTheme": "Mode de fonctionnement",
+   "sousThemeNum": "3",
+   "numero": "2",
+   "question": "Combien existe-t-il de principes de fonctionnement des extincteurs portatifs ?",
+   "reponses": [
+    "1 principe.",
+    "2 principes.",
+    "3 principes.",
+    "4 principes.",
+    "Aucune des réponses précédentes."
+   ],
+   "correctes": [
+    1
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 18,
+    "bonnesBrut": "2",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "les-ms-03",
+   "theme": "Les MS",
+   "sousTheme": "Moyens portatifs",
+   "sousThemeNum": "1",
+   "numero": "3",
+   "question": "Quelle est la fréquence réglementaire de vérification des extincteurs ?",
+   "reponses": [
+    "Trimestrielle.",
+    "Semestrielle.",
+    "Annuelle.",
+    "Biennale",
+    "Quinquennale.",
+    "Aucune des réponses précédentes."
+   ],
+   "correctes": [
+    2
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 30,
+    "bonnesBrut": "3",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "les-ms-04",
+   "theme": "Les MS",
+   "sousTheme": "Moyens fixes",
+   "sousThemeNum": "2",
+   "numero": "4",
+   "question": "Quels sont les éléments qui composent obligatoirement un R.I.A. ?",
+   "reponses": [
+    "Un robinet d'arrêt.",
+    "Une hache.",
+    "Un tuyau semi-rigide.",
+    "Un tuyau souple.",
+    "Aucune des réponses précédentes."
+   ],
+   "correctes": [
+    0,
+    2
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 42,
+    "bonnesBrut": "1 3",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "les-ms-05",
+   "theme": "Les MS",
+   "sousTheme": "Moyens fixes",
+   "sousThemeNum": "2",
+   "numero": "5",
+   "question": "Que signifie le terme R.I.A. ?",
+   "reponses": [
+    "Réserve d'Incendie Auxiliaire.",
+    "Robinet d'Intervention Armé.",
+    "Robinet d'Incendie Armé.",
+    "Robinet d'Incendie Auxiliaire.",
+    "Aucune des réponses précédentes."
+   ],
+   "correctes": [
+    2
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 54,
+    "bonnesBrut": "3",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "les-ms-06",
+   "theme": "Les MS",
+   "sousTheme": "Moyens portatifs",
+   "sousThemeNum": "1",
+   "numero": "6",
+   "question": "Pour utiliser un extincteur à pression auxiliaire vous devez :",
+   "reponses": [
+    "Le percuter.",
+    "Le coucher.",
+    "Le dégoupiller.",
+    "Appuyer sur la poignée de diffusion.",
+    "Vérifier que le diffuseur est bien en place.",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 66,
+    "bonnesBrut": "1 3 4 5",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "les-ms-07",
+   "theme": "Les MS",
+   "sousTheme": "Moyens portatifs",
+   "sousThemeNum": "1",
+   "numero": "7",
+   "question": "Quelle est la distance d'attaque d'un extincteur portatif à poudre de 6 kilos ?",
+   "reponses": [
+    "Moins d'un mètre.",
+    "1 à 2 mètres.",
+    "3 à 4 mètres.",
+    "5 à 6 mètres.",
+    "Plus de 6 mètres.",
+    "Aucune des réponses précédentes."
+   ],
+   "correctes": [
+    2
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 78,
+    "bonnesBrut": "3",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "les-ms-08",
+   "theme": "Les MS",
+   "sousTheme": "Moyens portatifs",
+   "sousThemeNum": "1",
+   "numero": "8",
+   "question": "Quelle est la distance d'attaque d'un extincteur portatif à CO² de 2 kilos ?",
+   "reponses": [
+    "Un mètre environ.",
+    "2 à 3 mètres.",
+    "3 à 4 mètres.",
+    "5 à 6 mètres.",
+    "Plus de 6 mètres.",
+    "Aucune des réponses précédentes."
+   ],
+   "correctes": [
+    0
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 90,
+    "bonnesBrut": "1",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "les-ms-09",
+   "theme": "Les MS",
+   "sousTheme": "Mode de fonctionnement",
+   "sousThemeNum": "3",
+   "numero": "9",
+   "question": "Un extincteur CO2 est un extincteur à pression :",
+   "reponses": [
+    "Permanente.",
+    "Auxiliaire",
+    "Variable.",
+    "Atmosphérique",
+    "Aucune des réponses précédentes."
+   ],
+   "correctes": [
+    0
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 102,
+    "bonnesBrut": "1",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "les-ms-10",
+   "theme": "Les MS",
+   "sousTheme": "Autres",
+   "sousThemeNum": "5",
+   "numero": "10",
+   "question": "Font partie des moyens de secours :",
+   "reponses": [
+    "Les extincteurs",
+    "Le S.S.I",
+    "Les poteaux d'incendie",
+    "Le désenfumage",
+    "L'éclairage de sécurité",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    0,
+    1,
+    2
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 114,
+    "bonnesBrut": "1 2 3",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "les-ms-11",
+   "theme": "Les MS",
+   "sousTheme": "Autres",
+   "sousThemeNum": "5",
+   "numero": "11",
+   "question": "Font partie des moyens d'extinction :",
+   "reponses": [
+    "Les extincteurs",
+    "Le S.S.I",
+    "Les poteaux d'incendie",
+    "Le désenfumage",
+    "L'éclairage de sécurité",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    0,
+    2
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 126,
+    "bonnesBrut": "1 3",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "les-ms-12",
+   "theme": "Les MS",
+   "sousTheme": "Moyens fixes",
+   "sousThemeNum": "2",
+   "numero": "12",
+   "question": "En E.R.P quelle doit-être la pression minimale d'un robinet d'incendie armé (RIA)",
+   "reponses": [
+    "1 bar",
+    "2,5 bars au RIA le plus défavorisé",
+    "2,5 bars au RIA le plus favorisé",
+    "3 bars",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    1
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 138,
+    "bonnesBrut": "2",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "les-ms-13",
+   "theme": "Les MS",
+   "sousTheme": "Mode de fonctionnement",
+   "sousThemeNum": "3",
+   "numero": "13",
+   "question": "Pour utiliser un extincteur à pression permanente vous devez :",
+   "reponses": [
+    "Le percuter.",
+    "Le coucher.",
+    "Le dégoupiller.",
+    "Appuyer sur la poignée de diffusion.",
+    "Vérifier que le diffuseur est bien en place.",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    2,
+    3,
+    4
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 150,
+    "bonnesBrut": "3 4 5",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "les-ms-14",
+   "theme": "Les MS",
+   "sousTheme": "Moyens fixes",
+   "sousThemeNum": "2",
+   "numero": "14",
+   "question": "Quelle est l'autre appellation du moyen de secours dénommé \"colonne en charge\" ?",
+   "reponses": [
+    "colonne sèche",
+    "colonne haute",
+    "colonne humide",
+    "colonne sous pression",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    2
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 162,
+    "bonnesBrut": "3",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "les-ms-15",
+   "theme": "Les MS",
+   "sousTheme": "Entretien élémentaire",
+   "sousThemeNum": "4",
+   "numero": "15",
+   "question": "Quelles sont les opérations de surveillance à réaliser sur une installation de RIA ?",
+   "reponses": [
+    "Vérifier l'absence d'eau dans le tuyau du RIA",
+    "Contrôler le bon fonctionnement du robinet d’arrêt manuel",
+    "S'assurer que le coffret dans lequel se trouve le RIA est fermé à clé",
+    "S'assurer que le RIA est en eau",
+    "Aucune des réponses"
+   ],
+   "correctes": [
+    1,
+    3
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 174,
+    "bonnesBrut": "2 4",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "les-ms-16",
+   "theme": "Les MS",
+   "sousTheme": "Entretien élémentaire",
+   "sousThemeNum": "4",
+   "numero": "16",
+   "question": "Quelles sont les opérations de surveillance à réaliser sur une colonne sèche ?",
+   "reponses": [
+    "Vérifier la présence des bouchons à chaque niveau",
+    "Contrôler le bon fonctionnement de la robinetterie",
+    "S'assurer que le local dans lequel la colonne sèche se trouve est fermé à clé",
+    "S'assurer du libre accès des raccords d'alimentation",
+    "Aucune des réponses"
+   ],
+   "correctes": [
+    0,
+    1,
+    3
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 186,
+    "bonnesBrut": "1 2 4",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "les-ms-17",
+   "theme": "Les MS",
+   "sousTheme": "",
+   "sousThemeNum": "Code",
+   "numero": "17",
+   "question": "En IGH quelle doit-être la pression minimale d'un robinet d'incendie armé (RIA)",
+   "reponses": [
+    "2,5 bars au RIA le plus défavorisé",
+    "2,5 bars au RIA le plus favorisé",
+    "4 bars au RIA le plus favorisé",
+    "4 bars au RIA le plus défavorisé",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    3
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 198,
+    "bonnesBrut": "4",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "les-ms-18",
+   "theme": "Les MS",
+   "sousTheme": "",
+   "sousThemeNum": "Code",
+   "numero": "18",
+   "question": "Combien de colonne sèche doit-il y avoir en IGH ?",
+   "reponses": [
+    "Une par escalier",
+    "Une par compartiment",
+    "Une par facade accessible",
+    "Un nombre défini par la commission de sécurité compétente",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    0
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 210,
+    "bonnesBrut": "1",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "les-ms-19",
+   "theme": "Les MS",
+   "sousTheme": "",
+   "sousThemeNum": "Code",
+   "numero": "19",
+   "question": "En IGH, quel est le diamètre nominal d'une colonne séche ?",
+   "reponses": [
+    "65 mm",
+    "100 mm",
+    "150 mm",
+    "200 mm",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    1
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 222,
+    "bonnesBrut": "2",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "les-ms-20",
+   "theme": "Les MS",
+   "sousTheme": "",
+   "sousThemeNum": "Code",
+   "numero": "20",
+   "question": "En IGH, quelle est la pression d'alimentation d'une colonne en charge ?",
+   "reponses": [
+    "comprise entre 4 et 6 bars",
+    "comprise entre 5 et 7 bars",
+    "comprise entre 7 et 9 bars",
+    "variable suivant le classement",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    2
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 234,
+    "bonnesBrut": "3",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "les-ms-21",
+   "theme": "Les MS",
+   "sousTheme": "",
+   "sousThemeNum": "Code",
+   "numero": "21",
+   "question": "En régle générale, en IGH quelle doit être la capacité minimale pour assurer l'alimentation des colonnes en charge ?",
+   "reponses": [
+    "60 m3",
+    "90 m3",
+    "100 m3",
+    "120 m3",
+    "200 m3",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    3
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 246,
+    "bonnesBrut": "4",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "les-ms-22",
+   "theme": "Les MS",
+   "sousTheme": "",
+   "sousThemeNum": "Code",
+   "numero": "22",
+   "question": "Combien d'appareils émetteurs-récepteurs radio, le service de sécurité incendie d'un IGH doit-il pouvoir mettre à disposition des pompiers ?",
+   "reponses": [
+    "2",
+    "4",
+    "6",
+    "Aucun",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    1
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 258,
+    "bonnesBrut": "2",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "les-ms-23",
+   "theme": "Les MS",
+   "sousTheme": "",
+   "sousThemeNum": "Code",
+   "numero": "23",
+   "question": "Dans le dispositif d'intercommunication avec l'escalier et le compartiment IGH, le plan du niveau doit comporter l'emplacement :",
+   "reponses": [
+    "des ouvrants de désenfumage et de leurs commandes",
+    "des moyens de secours",
+    "des vannes d'arrêt et du téléphone d'alerte",
+    "des distributeurs de boissons",
+    "du bureau d'accueil et du téléphone urbain",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    0,
+    1,
+    2
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 270,
+    "bonnesBrut": "1 2 3",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "les-ms-24",
+   "theme": "Les MS",
+   "sousTheme": "",
+   "sousThemeNum": "Code",
+   "numero": "24",
+   "question": "A quelle distance doit se trouver le raccord d'alimentation d'une colonne séche ?",
+   "reponses": [
+    "20 m d'un véhicule d'incendie et de secours",
+    "60 m maxi de l'entrée de l'établissement",
+    "60 m maxi d'un poteau d'incendie",
+    "100 m maxi d'un poteau d'incendie",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    2
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 282,
+    "bonnesBrut": "3",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "les-ms-25",
+   "theme": "Les MS",
+   "sousTheme": "",
+   "sousThemeNum": "Code",
+   "numero": "25",
+   "question": "En IGH où sont placés les dispositifs phoniques permettant de donner l'alerte intérieure au PCS ?",
+   "reponses": [
+    "Dans les circulations privatives",
+    "Dans les locaux à risques",
+    "Dans les locaux privatifs",
+    "Dans les combles",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    4
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 294,
+    "bonnesBrut": "5",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "le-ssi-01",
+   "theme": "Le SSI",
+   "sousTheme": "Principes fondamentaux",
+   "sousThemeNum": "1",
+   "numero": "1",
+   "question": "Quelle est la différence essentielle entre un S.S.I de catégorie A et un S.S.I de catégorie B ?",
+   "reponses": [
+    "le centralisateur de mise en sécurité incendie",
+    "les dispositifs actionnés de sécurité",
+    "les détecteurs automatiques d'incendie",
+    "l'équipement de sécurité incendie",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    2
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 8,
+    "bonnesBrut": "3",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "le-ssi-02",
+   "theme": "Le SSI",
+   "sousTheme": "L'alarme",
+   "sousThemeNum": "6",
+   "numero": "2",
+   "question": "Qu'est-ce-que l'alarme restreinte ?",
+   "reponses": [
+    "un signal direct au centre d'incendie et de secours",
+    "un signal d'évacuation qui prévient les occupants",
+    "un appel téléphonique au chef d'établissement",
+    "un dispositif de communication entre les agents de sécurité",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    4
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 20,
+    "bonnesBrut": "5",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "le-ssi-03",
+   "theme": "Le SSI",
+   "sousTheme": "L'alarme",
+   "sousThemeNum": "6",
+   "numero": "3",
+   "question": "Qu'est-ce que l'alarme générale ?",
+   "reponses": [
+    "un signal sonore au poste central de sécurité",
+    "un appel direct au centre d'incendie et de secours",
+    "un signal sonore qui prévient les occupants d'avoir à évacuer les lieux",
+    "un appel téléphonique général pour éviter la panique en cas d'incendie",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    2
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 32,
+    "bonnesBrut": "3",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "le-ssi-04",
+   "theme": "Le SSI",
+   "sousTheme": "le SDI",
+   "sousThemeNum": "2",
+   "numero": "4",
+   "question": "Parmi ces propositions, quels sont les différents types de détecteurs automatiques d'incendie ?",
+   "reponses": [
+    "thermostatique",
+    "tactile",
+    "thermovélocimétrique",
+    "olfactif",
+    "optique",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    0,
+    2,
+    4
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 44,
+    "bonnesBrut": "1 3 5",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "le-ssi-05",
+   "theme": "Le SSI",
+   "sousTheme": "le SDI",
+   "sousThemeNum": "2",
+   "numero": "5",
+   "question": "A quel principe de fonctionnement associe t-on un détecteur thermovélocimétrique",
+   "reponses": [
+    "à l'élévation de la température dans un temps donné",
+    "à l'association de l'élévation de température et de fumées",
+    "à l'association de l'élévation de température et de flammes",
+    "à l'élévation de la température et détection de vapeurs combustibles",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    0
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 56,
+    "bonnesBrut": "1",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "le-ssi-06",
+   "theme": "Le SSI",
+   "sousTheme": "Principes fondamentaux",
+   "sousThemeNum": "1",
+   "numero": "6",
+   "question": "Quel est le niveau d'accès pour effectuer un réarmement suite à un dérangement sur le SSI ?",
+   "reponses": [
+    "niveau d'accès 0",
+    "niveau d'accès 1",
+    "niveau d'accès 2",
+    "niveau d'accès 3",
+    "niveau d'accès 4",
+    "niveau d'accès 5",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    2
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 68,
+    "bonnesBrut": "3",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "le-ssi-07",
+   "theme": "Le SSI",
+   "sousTheme": "La signalisation",
+   "sousThemeNum": "4",
+   "numero": "7",
+   "question": "Un voyant rouge fixe sur l'US (unité de signalisation) indique ?",
+   "reponses": [
+    "un défaut de ligne",
+    "une sensibilisation d'un D.A.I",
+    "une zone en maintenance technique",
+    "une zone mise hors service",
+    "tous les DAS sont en position de sécurité",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    4
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 80,
+    "bonnesBrut": "5",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "le-ssi-08",
+   "theme": "Le SSI",
+   "sousTheme": "La signalisation",
+   "sousThemeNum": "4",
+   "numero": "8",
+   "question": "Qu'indique l'Unité de Signalisation lorsqu'un \"voyant rouge\" clignote ?",
+   "reponses": [
+    "un défaut de ligne",
+    "une zone mise hors service",
+    "les Dispositifs Actionnés de Sécurité en position de sécurité",
+    "les Dispositifs Actionnés de Sécurité en position d'attente",
+    "les lampes de l'unité de signalisation sont défectueuses",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    5
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 92,
+    "bonnesBrut": "6",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "le-ssi-09",
+   "theme": "Le SSI",
+   "sousTheme": "Les asservissements",
+   "sousThemeNum": "5",
+   "numero": "9",
+   "question": "Quels sont les éléments composant un SMSI",
+   "reponses": [
+    "Un SDI",
+    "Un ou plusieurs DAS",
+    "Un ou plusieurs DM",
+    "Un CMSI",
+    "Un ou plusieurs DAI",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    1,
+    3
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 104,
+    "bonnesBrut": "2 4",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "le-ssi-10",
+   "theme": "Le SSI",
+   "sousTheme": "le SDI",
+   "sousThemeNum": "2",
+   "numero": "10",
+   "question": "Quel est la fonction d'un SDI ?",
+   "reponses": [
+    "De collecter les informations provenant des DAS et de nous informer de leur état.",
+    "De mettre en sécurité le bâtiment.",
+    "De collecter les informations provenant des détecteurs et de nous informer de leur état.",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    2
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 116,
+    "bonnesBrut": "3",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "le-ssi-11",
+   "theme": "Le SSI",
+   "sousTheme": "L'alarme",
+   "sousThemeNum": "6",
+   "numero": "11",
+   "question": "Quelle est la durée minimale de la diffusion de l'alarme générale ?",
+   "reponses": [
+    "1 minute",
+    "5 minutes",
+    "10 minutes",
+    "1 heure",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    1
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 128,
+    "bonnesBrut": "2",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "le-ssi-12",
+   "theme": "Le SSI",
+   "sousTheme": "Principes fondamentaux",
+   "sousThemeNum": "1",
+   "numero": "12",
+   "question": "A quoi sert une U.G.C.I.S ?",
+   "reponses": [
+    "Centraliser les informations de la détection",
+    "Commander depuis le PC les organes de sécurité",
+    "Gérer les issues de secours",
+    "Visualiser les détections",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    2
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 140,
+    "bonnesBrut": "3",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "le-ssi-13",
+   "theme": "Le SSI",
+   "sousTheme": "Principes fondamentaux",
+   "sousThemeNum": "1",
+   "numero": "13",
+   "question": "A quoi sert une U.C.M.C ?",
+   "reponses": [
+    "Centraliser les informations de la détection.",
+    "Commander depuis le C.M.S.I les dispositifs actionnés de sécurité.",
+    "Gérer les issues de secours.",
+    "Visualiser les détections.",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    1
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 152,
+    "bonnesBrut": "2",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "le-ssi-14",
+   "theme": "Le SSI",
+   "sousTheme": "La signalisation",
+   "sousThemeNum": "4",
+   "numero": "14",
+   "question": "Sur l'unité de signalisation qu'indique un voyant jaune fixe ?",
+   "reponses": [
+    "Un D.A.S est en dérangement.",
+    "Un D.A.S n'est plus en position d'attente.",
+    "Tous les D.A.S sont en position d'attente.",
+    "Un D.A.S est en position de sécurité.",
+    "Tous les D.A.S sont en position de sécurité.",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    0
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 164,
+    "bonnesBrut": "1",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "le-ssi-15",
+   "theme": "Le SSI",
+   "sousTheme": "le SDI",
+   "sousThemeNum": "2",
+   "numero": "15",
+   "question": "On trouve des D.M dans un S.S.I de catégorie :",
+   "reponses": [
+    "A",
+    "B",
+    "D",
+    "E",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 176,
+    "bonnesBrut": "1 2 3 4",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "le-ssi-16",
+   "theme": "Le SSI",
+   "sousTheme": "Les asservissements",
+   "sousThemeNum": "5",
+   "numero": "16",
+   "question": "Un feu se déclare dans une circulation horizontale commune d'un IGH, quelles sont les mises en sécurité automatiques qui se déclenchent ?",
+   "reponses": [
+    "le démarrage du groupe électrogène",
+    "le désenfumage",
+    "le rappel des ascenseurs prioritaires",
+    "le compartimentage",
+    "le non arrêt des ascenseurs",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    1,
+    3,
+    4
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 188,
+    "bonnesBrut": "2 4 5",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "le-ssi-17",
+   "theme": "Le SSI",
+   "sousTheme": "Les asservissements",
+   "sousThemeNum": "5",
+   "numero": "17",
+   "question": "Lors de la mise en route du désenfumage quels D.A.S seront sollicités ?",
+   "reponses": [
+    "Les volets d'amenée d'air et d'extraction des fumées.",
+    "Les clapets de ventilation ou de climatisation.",
+    "La fermeture des portes C.F.",
+    "Le non-stop des ascenseurs dans la zône concernée.",
+    "les coffrets de relayage.",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    0,
+    4
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 200,
+    "bonnesBrut": "1 5",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "le-ssi-18",
+   "theme": "Le SSI",
+   "sousTheme": "Les asservissements",
+   "sousThemeNum": "5",
+   "numero": "18",
+   "question": "Lors de la mise en route du compartimentage quels D.A.S seront sollicités ?",
+   "reponses": [
+    "Les volets d'amenée d'air et d'extraction des fumées.",
+    "Les clapets de ventilation ou de climatisation.",
+    "Les portes C.F.",
+    "les coffrets de relayage.",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    1,
+    2
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 212,
+    "bonnesBrut": "2 3",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "le-ssi-19",
+   "theme": "Le SSI",
+   "sousTheme": "Autres",
+   "sousThemeNum": "7",
+   "numero": "19",
+   "question": "Qu'appelle t on le \"non-arrêt ascenseur\" ?",
+   "reponses": [
+    "Les ascenseurs vont du niveau le plus bas au niveau le plus haut du bâtiment sans s'arrêter aux étages intermédiaires",
+    "Les ascenseurs ne s'arrêtent plus dans le compartiment inondé",
+    "C'est l'impossibilité de couper le courant en machinerie ascenseur",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    3
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 224,
+    "bonnesBrut": "4",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "le-ssi-20",
+   "theme": "Le SSI",
+   "sousTheme": "Les asservissements",
+   "sousThemeNum": "5",
+   "numero": "20",
+   "question": "Quels sont les DAS qui participent à la fonction de désenfumage ?",
+   "reponses": [
+    "les volets de désenfumage",
+    "les clapets coupe-feu",
+    "les exutoires",
+    "les diffuseurs sonores",
+    "les ouvrants en façade",
+    "les portes coupe-feu",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    0,
+    2,
+    4
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 236,
+    "bonnesBrut": "1 3 5",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "le-ssi-21",
+   "theme": "Le SSI",
+   "sousTheme": "Principes fondamentaux",
+   "sousThemeNum": "1",
+   "numero": "21",
+   "question": "Dans cette liste, quel(s) élément(s) entre(nt) dans la composition d'un S.S.I de catégorie A ?",
+   "reponses": [
+    "l'Unité Centralisée Manuelle de Commande",
+    "le Centralisateur de Mise en Sécurité Incendie",
+    "l'Unité de Gestion d'Alerte",
+    "les Alimentations Electriques de Sécurité",
+    "L'agent de sécurité",
+    "l'Unité de Gestion d'Alarme",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    1,
+    3,
+    5
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 248,
+    "bonnesBrut": "2 4 6",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "le-ssi-22",
+   "theme": "Le SSI",
+   "sousTheme": "Principes fondamentaux",
+   "sousThemeNum": "1",
+   "numero": "22",
+   "question": "Dans quelles catégories de S.S.I trouve-t- on un C.M.S.I ?",
+   "reponses": [
+    "catégorie A",
+    "catégorie B",
+    "catégorie C",
+    "catégorie D",
+    "catégorie E",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    0,
+    1
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 260,
+    "bonnesBrut": "1 2",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "le-ssi-23",
+   "theme": "Le SSI",
+   "sousTheme": "Autres",
+   "sousThemeNum": "7",
+   "numero": "23",
+   "question": "Qu'est ce qu'une U.A.E ?",
+   "reponses": [
+    "une Unité d'Aide à l'Entraînement",
+    "une Unité d'Assistance à l'Exploitation",
+    "une Unité Assistée d'Evacuation",
+    "une Unité d'Aide à l'Exploitation",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    3
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 272,
+    "bonnesBrut": "4",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "le-ssi-24",
+   "theme": "Le SSI",
+   "sousTheme": "le SMSI",
+   "sousThemeNum": "3",
+   "numero": "24",
+   "question": "Quels élements peuvent entrer dans la composition d'un SMSI",
+   "reponses": [
+    "Un SDI",
+    "Un CMSI",
+    "Des DAS",
+    "Une AES",
+    "Aucune des réponses"
+   ],
+   "correctes": [
+    1,
+    2,
+    3
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 284,
+    "bonnesBrut": "2 3 4",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "le-ssi-25",
+   "theme": "Le SSI",
+   "sousTheme": "L'alarme",
+   "sousThemeNum": "6",
+   "numero": "25",
+   "question": "Quel est le rôle de l'UGA ?",
+   "reponses": [
+    "De donner des indications sur la positions des DAS",
+    "De commander les DAS",
+    "De mettre en route le processus d'alarme",
+    "De réarmer le SSI",
+    "Aucune des réponses"
+   ],
+   "correctes": [
+    2
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 296,
+    "bonnesBrut": "3",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "le-ssi-26",
+   "theme": "Le SSI",
+   "sousTheme": "",
+   "sousThemeNum": "Code",
+   "numero": "26",
+   "question": "Les détecteurs automatiques d'incendie en IGH doivent être implantés :",
+   "reponses": [
+    "Dans les escaliers",
+    "Dans les circulations horizontales",
+    "Dans le poste central de sécurité",
+    "Dans les sanitaires",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    1,
+    2
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 308,
+    "bonnesBrut": "2 3",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "le-ssi-27",
+   "theme": "Le SSI",
+   "sousTheme": "",
+   "sousThemeNum": "Code",
+   "numero": "27",
+   "question": "En IGH, la diffusion de l'alarme générale sonore doit être :",
+   "reponses": [
+    "généralisée à l'ensemble de l'immeuble",
+    "limitée aux locaux situés en infrastructure",
+    "limitée au compartiment sinistré",
+    "limitéé à deux compartiments",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    2
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 320,
+    "bonnesBrut": "3",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "roles-et-missions-des-agents-01",
+   "theme": "Rôles et missions des agents",
+   "sousTheme": "Le service de sécurité (Arrêté, missions, …)",
+   "sousThemeNum": "1",
+   "numero": "1",
+   "question": "Quelles sont les missions spécifiques du service de sécurité incendie ?",
+   "reponses": [
+    "L'assistance à personne au sein des établissements où ils exercent",
+    "L'exploitation du contrôle d'accés",
+    "Le filtrage des visiteurs",
+    "La prévention des incendies",
+    "Aucune des réponses précédentes"
+   ],
+   "correctes": [
+    0,
+    3
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 8,
+    "bonnesBrut": "1 4",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "roles-et-missions-des-agents-02",
+   "theme": "Rôles et missions des agents",
+   "sousTheme": "Le service de sécurité (Arrêté, missions, …)",
+   "sousThemeNum": "1",
+   "numero": "2",
+   "question": "Parmis ces propositions, indiquer les missions du service de sécurité incendie.",
+   "reponses": [
+    "Assurer la vacuité des cheminements d'évacuation jusqu'à la voie publique",
+    "Surveiller l'entretien des espaces verts",
+    "Faire appliquer les consignes en cas d'intrusion",
+    "Tenir à jour le registre de sécurité",
+    "Aucune des réponses précédentes"
+   ],
+   "correctes": [
+    0,
+    3
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 20,
+    "bonnesBrut": "1 4",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "roles-et-missions-des-agents-03",
+   "theme": "Rôles et missions des agents",
+   "sousTheme": "Le service de sécurité (Arrêté, missions, …)",
+   "sousThemeNum": "1",
+   "numero": "3",
+   "question": "Indiquer les conditions requises pour exercer l'emploi d'agent de sécurité incendie.",
+   "reponses": [
+    "Aptitude médicale",
+    "Titulaire d'une qualification de secourisme à jour",
+    "Titulaire d'une habilitation électrique adaptée",
+    "Aucune des réponses précédentes"
+   ],
+   "correctes": [
+    0,
+    1,
+    2
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 32,
+    "bonnesBrut": "1 2 3",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "roles-et-missions-des-agents-04",
+   "theme": "Rôles et missions des agents",
+   "sousTheme": "Le service de sécurité (Arrêté, missions, …)",
+   "sousThemeNum": "1",
+   "numero": "4",
+   "question": "Indiquer les missions d'un agent S.S.I.A.P 1.",
+   "reponses": [
+    "Prévention des incendies.",
+    "Evacuation du public.",
+    "Intervention précoce face aux incendies.",
+    "Assistance à personnes.",
+    "Direction du P.C.Sécurité.",
+    "Entretien élémentaire des moyens de secours.",
+    "Aucune des réponses précédentes"
+   ],
+   "correctes": [
+    0,
+    1,
+    2,
+    3,
+    5
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 44,
+    "bonnesBrut": "1 2 3 4 6",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "roles-et-missions-des-agents-05",
+   "theme": "Rôles et missions des agents",
+   "sousTheme": "Le service de sécurité (Arrêté, missions, …)",
+   "sousThemeNum": "1",
+   "numero": "5",
+   "question": "Indiquer le ou les cas où un service de sécurité incendie est constitué obligatoirement avec des agents SSIAP.",
+   "reponses": [
+    "Dans tout type d'ERP",
+    "Dans tout IGH",
+    "Seulement s'il y a des locaux à sommeil",
+    "Seulement la nuit",
+    "Uniquement pendant la présence du public",
+    "Aucune des réponses précédentes"
+   ],
+   "correctes": [
+    1
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 56,
+    "bonnesBrut": "2",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "roles-et-missions-des-agents-06",
+   "theme": "Rôles et missions des agents",
+   "sousTheme": "Le service de sécurité (Arrêté, missions, …)",
+   "sousThemeNum": "1",
+   "numero": "6",
+   "question": "Que signifie S.S.I.A.P ?",
+   "reponses": [
+    "Système de sécurité incendie et d'accessibilité aux personnes",
+    "Service de sécurité incendie et d'aide personnelle",
+    "Service de sûreté incendie et d'aide aux personnels",
+    "Service de sûreté incendie et d'aide psychologique",
+    "Système de sécurité incendie et d'assistance à personnes",
+    "Aucune des réponses précédentes"
+   ],
+   "correctes": [
+    5
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 68,
+    "bonnesBrut": "6",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "roles-et-missions-des-agents-07",
+   "theme": "Rôles et missions des agents",
+   "sousTheme": "Le service de sécurité (Arrêté, missions, …)",
+   "sousThemeNum": "1",
+   "numero": "7",
+   "question": "Indiquer les informations que l'on trouve dans l'Arrêté relatif au SSIAP.",
+   "reponses": [
+    "Les missions des SSIAP",
+    "La rémunération des SSIAP",
+    "Le niveau de qualification des SSIAP",
+    "La formation des agents de sûreté",
+    "L'emploi des SSIAP",
+    "Aucune des réponses précédentes"
+   ],
+   "correctes": [
+    0,
+    2,
+    4
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 80,
+    "bonnesBrut": "1 3 5",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "roles-et-missions-des-agents-08",
+   "theme": "Rôles et missions des agents",
+   "sousTheme": "Mise en œuvre des MS (méthode, protection individuelle,…)",
+   "sousThemeNum": "5",
+   "numero": "8",
+   "question": "Qui peut utiliser une colonne sèche en ERP et en IGH ?",
+   "reponses": [
+    "Le chef d'établissement",
+    "Les agents SSIAP",
+    "Le personnel",
+    "Le public",
+    "Les pompiers",
+    "Aucune des réponses précédentes"
+   ],
+   "correctes": [
+    4
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 92,
+    "bonnesBrut": "5",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "roles-et-missions-des-agents-09",
+   "theme": "Rôles et missions des agents",
+   "sousTheme": "Mise en œuvre des MS (méthode, protection individuelle,…)",
+   "sousThemeNum": "5",
+   "numero": "9",
+   "question": "Qui peut utiliser les RIA dans un ERP ou un IGH?",
+   "reponses": [
+    "Le chef d'établissement",
+    "Les agents SSIAP",
+    "Le personnel",
+    "Le public",
+    "Les pompiers",
+    "Aucune des réponses précédentes"
+   ],
+   "correctes": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 104,
+    "bonnesBrut": "1 2 3 4 5",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "roles-et-missions-des-agents-10",
+   "theme": "Rôles et missions des agents",
+   "sousTheme": "Le P.C.Sécurité",
+   "sousThemeNum": "3",
+   "numero": "10",
+   "question": "Que trouve t'on comme documents au P.C Sécurité ?",
+   "reponses": [
+    "Le registre des entrées et sorties du personnel.",
+    "Les différents plans de l'établissement.",
+    "Les consignes générales d'incendie.",
+    "Les consignes particulières de sécurité.",
+    "Les numéros d'appel d'urgence.",
+    "Aucune des réponses précédentes."
+   ],
+   "correctes": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 116,
+    "bonnesBrut": "2 3 4 5",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "roles-et-missions-des-agents-11",
+   "theme": "Rôles et missions des agents",
+   "sousTheme": "Mise en œuvre des MS (méthode, protection individuelle,…)",
+   "sousThemeNum": "5",
+   "numero": "11",
+   "question": "Lors d'une ronde,vous découvrez un début d'incendie dans un local. Que faites vous en premier ?",
+   "reponses": [
+    "J'ouvre la porte sans prendre de précautions particulières",
+    "Je préviens le P.C.S",
+    "Je préviens les pompiers",
+    "Je préviens le chef du service de sécurité",
+    "Je fais évacuer l'établissement par précaution",
+    "Aucune des réponses précédentes"
+   ],
+   "correctes": [
+    1
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 128,
+    "bonnesBrut": "2",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "roles-et-missions-des-agents-12",
+   "theme": "Rôles et missions des agents",
+   "sousTheme": "Consignes de sécurité et main courante",
+   "sousThemeNum": "2",
+   "numero": "12",
+   "question": "Les consignes générales sont destinées :",
+   "reponses": [
+    "Au public et au personnel",
+    "Uniquement aux agents SSIAP",
+    "A une catégorie de personnes déterminée",
+    "Aucune des réponses précédentes"
+   ],
+   "correctes": [
+    0
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 140,
+    "bonnesBrut": "1",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "roles-et-missions-des-agents-13",
+   "theme": "Rôles et missions des agents",
+   "sousTheme": "Consignes de sécurité et main courante",
+   "sousThemeNum": "2",
+   "numero": "13",
+   "question": "Les consignes particulières sont destinées :",
+   "reponses": [
+    "Au public et au personnel",
+    "Uniquement aux agents SSIAP",
+    "A une catégorie de personnes déterminée",
+    "Aucune des réponses précédentes"
+   ],
+   "correctes": [
+    2
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 152,
+    "bonnesBrut": "3",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "roles-et-missions-des-agents-14",
+   "theme": "Rôles et missions des agents",
+   "sousTheme": "Le service de sécurité (Arrêté, missions, …)",
+   "sousThemeNum": "1",
+   "numero": "14",
+   "question": "Qui assure la permanence au poste de sécurité en situation de crise ?",
+   "reponses": [
+    "L'agent de sécurité incendie SSIAP 1",
+    "Le chef d'équipe sécurité incendie SSIAP 2",
+    "Le directeur du site",
+    "Tout le personnel de l'établissement",
+    "Aucune des réponses précédentes",
+    "Aucune des réponses précédentes"
+   ],
+   "correctes": [
+    1
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 164,
+    "bonnesBrut": "2",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "roles-et-missions-des-agents-15",
+   "theme": "Rôles et missions des agents",
+   "sousTheme": "Consignes de sécurité et main courante",
+   "sousThemeNum": "2",
+   "numero": "15",
+   "question": "Indiquer ce que l'on doit inscrire sur la main courante ?",
+   "reponses": [
+    "La disparition de defauts de position d'attente des DAS",
+    "Les alarmes feu",
+    "Le nom des agents de sécurité incendie présents",
+    "Les départs et retours de ronde",
+    "La prise et la fin de service",
+    "Aucune des réponses précédentes"
+   ],
+   "correctes": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 176,
+    "bonnesBrut": "2 3 4 5",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "roles-et-missions-des-agents-16",
+   "theme": "Rôles et missions des agents",
+   "sousTheme": "Rondes et surveillance des travaux",
+   "sousThemeNum": "4",
+   "numero": "16",
+   "question": "Indiquer le ou les permis que l'on doit posséder pour effectuer des travaux de soudure.",
+   "reponses": [
+    "Permis de soudure",
+    "Permis de travail",
+    "Permis de fouille",
+    "Permis de feu",
+    "Permis d'incendie",
+    "Aucune des réponses précédentes"
+   ],
+   "correctes": [
+    3
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 188,
+    "bonnesBrut": "4",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "roles-et-missions-des-agents-17",
+   "theme": "Rôles et missions des agents",
+   "sousTheme": "Rondes et surveillance des travaux",
+   "sousThemeNum": "4",
+   "numero": "17",
+   "question": "Indiquer les objectifs d'une ronde de sécurité incendie.",
+   "reponses": [
+    "Vérifier l'ouverture complète des dispositifs de désenfumage",
+    "Effectuer le contrôle visuel de l'éclairage de sécurité",
+    "Tester tous les détecteurs automatique d'incendie",
+    "Vérifier les conditions de fermeture des portes coupe-feu",
+    "Contrôler systématiquement le fonctionnement des interphones d'ascenseurs",
+    "Aucune des réponses précédentes"
+   ],
+   "correctes": [
+    1,
+    3
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 200,
+    "bonnesBrut": "2 4",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "roles-et-missions-des-agents-18",
+   "theme": "Rôles et missions des agents",
+   "sousTheme": "Rondes et surveillance des travaux",
+   "sousThemeNum": "4",
+   "numero": "18",
+   "question": "Indiquer les tâches entrant dans le cadre d'une ronde de sécurité incendie.",
+   "reponses": [
+    "Contrôler la vacuité des dégagements",
+    "Mettre en action les extincteurs",
+    "Contrôler le fonctionnement des interphones en IGH",
+    "vérifier les contacts de fin de course des DAS",
+    "Vérifier la présence et l'état des moyens d'extinction",
+    "Distribuer le courrier",
+    "Aucune des réponses précédentes"
+   ],
+   "correctes": [
+    0,
+    2,
+    4
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 212,
+    "bonnesBrut": "1 3 5",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "roles-et-missions-des-agents-19",
+   "theme": "Rôles et missions des agents",
+   "sousTheme": "Le P.C.Sécurité",
+   "sousThemeNum": "3",
+   "numero": "19",
+   "question": "Indiquer ce que l'on doit trouver au PCS",
+   "reponses": [
+    "Un coin repas",
+    "La vidéosurveillance",
+    "Les émetteurs recepteurs portatifs",
+    "Le SSI",
+    "Les clefs ou badges pour accéder à tous les locaux",
+    "Aucune des réponses précédentes"
+   ],
+   "correctes": [
+    2,
+    3,
+    4
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 224,
+    "bonnesBrut": "3 4 5",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "roles-et-missions-des-agents-20",
+   "theme": "Rôles et missions des agents",
+   "sousTheme": "Mise en œuvre des MS (méthode, protection individuelle,…)",
+   "sousThemeNum": "5",
+   "numero": "20",
+   "question": "Un extincteur peut être utilisé par :",
+   "reponses": [
+    "Le public",
+    "Le personnel de l'établissement",
+    "Les agents SSIAP",
+    "Les pompiers",
+    "Aucune des réponses précédentes"
+   ],
+   "correctes": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 236,
+    "bonnesBrut": "1 2 3 4",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "roles-et-missions-des-agents-21",
+   "theme": "Rôles et missions des agents",
+   "sousTheme": "Le service de sécurité (Arrêté, missions, …)",
+   "sousThemeNum": "1",
+   "numero": "21",
+   "question": "Sauf dispositions particulières, quand un service sécurité est imposé avec des agents de sécurité incendie, il est composé au minimum de :",
+   "reponses": [
+    "3 agents dont 1 chef d'équipe",
+    "3 agents et 1 chef d'équipe",
+    "2 agents dont 1 chef d'équipe",
+    "1 agent et 1 chef d'équipe",
+    "Aucune des réponses précédentes"
+   ],
+   "correctes": [
+    0
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 248,
+    "bonnesBrut": "1",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "roles-et-missions-des-agents-22",
+   "theme": "Rôles et missions des agents",
+   "sousTheme": "Consignes de sécurité et main courante",
+   "sousThemeNum": "2",
+   "numero": "22",
+   "question": "Le plan schématique destiné à faciliter l'intervention des secours extérieurs doit au minimum se trouver :",
+   "reponses": [
+    "Dans le bureau du chef d'établissement",
+    "A chaque entrée du bâtiment",
+    "Au PC sécurité",
+    "A l'accueil",
+    "Dans chaque local",
+    "Aucune des réponses précédentes"
+   ],
+   "correctes": [
+    1
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 260,
+    "bonnesBrut": "2",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "roles-et-missions-des-agents-23",
+   "theme": "Rôles et missions des agents",
+   "sousTheme": "Appel et réception des secours",
+   "sousThemeNum": "6",
+   "numero": "23",
+   "question": "Indiquer le message d'alerte le plus efficace ?",
+   "reponses": [
+    "Nature et localisation du sinistre / action menée",
+    "Nom / Prénom / Adresse / Nom et age des victimes / action menée",
+    "Nom de l'établissement / N° de tel / Nature du sinistre / action menée",
+    "Nom de l'établissement / N° de tel / Adresse / Nature du sinistre",
+    "Aucune des réponses précédentes"
+   ],
+   "correctes": [
+    3
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 272,
+    "bonnesBrut": "4",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "roles-et-missions-des-agents-24",
+   "theme": "Rôles et missions des agents",
+   "sousTheme": "Mise en œuvre des MS (méthode, protection individuelle,…)",
+   "sousThemeNum": "5",
+   "numero": "24",
+   "question": "Peut on mettre en œuvre un extincteur à eau pulvérisée sur une armoire électrique de 380V",
+   "reponses": [
+    "OUI",
+    "NON",
+    "Aucune des réponses précédentes"
+   ],
+   "correctes": [
+    0
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 284,
+    "bonnesBrut": "1",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "roles-et-missions-des-agents-25",
+   "theme": "Rôles et missions des agents",
+   "sousTheme": "Autres",
+   "sousThemeNum": "7",
+   "numero": "25",
+   "question": "Quelle couleur est interdite pour les effets portés au niveau du buste des agents SSIAP ?",
+   "reponses": [
+    "Jaune orange",
+    "Bleu marine",
+    "Rouge foncé",
+    "Gris clair",
+    "Bleu clair",
+    "Aucune des réponses précédentes"
+   ],
+   "correctes": [
+    1
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 296,
+    "bonnesBrut": "2",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "roles-et-missions-des-agents-26",
+   "theme": "Rôles et missions des agents",
+   "sousTheme": "Rondes et surveillance des travaux",
+   "sousThemeNum": "4",
+   "numero": "26",
+   "question": "Lors d'une ronde, vous apercevez de la fumée s'échappant d'un local technique. Que faites-vous ?",
+   "reponses": [
+    "Vous regagnez le poste de sécurité pour prévenir votre chef d'équipe",
+    "Vous vous approchez et ouvrez la porte pour connaître l'étendue du sinistre",
+    "Vous saisissez un moyen d'extinction et vous ouvrez prudemment le local",
+    "Vous contactez le poste de sécurité pour prévenir de la situation découverte",
+    "Aucune des réponses précédentes"
+   ],
+   "correctes": [
+    2,
+    3
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 308,
+    "bonnesBrut": "3 4",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "roles-et-missions-des-agents-27",
+   "theme": "Rôles et missions des agents",
+   "sousTheme": "Appel et réception des secours",
+   "sousThemeNum": "6",
+   "numero": "27",
+   "question": "Quels sont les points clefs d'un message d'alerte ?",
+   "reponses": [
+    "l'heure de découverte de l'événement",
+    "l'adresse exacte du lieu de l'événement",
+    "l'identité des victimes éventuelles",
+    "la nature de l'événement",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    1,
+    3
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 320,
+    "bonnesBrut": "2 4",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "roles-et-missions-des-agents-28",
+   "theme": "Rôles et missions des agents",
+   "sousTheme": "Rondes et surveillance des travaux",
+   "sousThemeNum": "4",
+   "numero": "28",
+   "question": "Quels sont les buts de la ronde de sécurité ?",
+   "reponses": [
+    "Surveiller les points dangereux",
+    "Détecter les faits anormaux ou les dangers",
+    "Prévenir les occupants de la fermeture de l'établissement",
+    "Vérifier l'application des consignes de sécurité",
+    "Aucune des réponses précédentes"
+   ],
+   "correctes": [
+    0,
+    1,
+    3
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 332,
+    "bonnesBrut": "1 2 4",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "roles-et-missions-des-agents-29",
+   "theme": "Rôles et missions des agents",
+   "sousTheme": "Consignes de sécurité et main courante",
+   "sousThemeNum": "2",
+   "numero": "29",
+   "question": "La main courante :",
+   "reponses": [
+    "Est tenue par le chef du service de sécurité incendie",
+    "Est un document dans lequel doivent apparaître tous les événements liés à la sécurité",
+    "Doit être obligatoirement sur papier",
+    "Est un registre hebdomadaire des anomalies",
+    "Doit être remplie par un agent chargé de la sécurité et signée à chaque fin de service",
+    "Aucune des réponses précédentes"
+   ],
+   "correctes": [
+    1,
+    4
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 344,
+    "bonnesBrut": "2 5",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "roles-et-missions-des-agents-30",
+   "theme": "Rôles et missions des agents",
+   "sousTheme": "Le service de sécurité (Arrêté, missions, …)",
+   "sousThemeNum": "1",
+   "numero": "30",
+   "question": "En qualité d'agent de sécurité incendie, pouvez vous utiliser une nacelle de nettoyage ?",
+   "reponses": [
+    "Oui",
+    "Non",
+    "Oui, sur ordre du chef de service de sécurité incendie",
+    "Oui, pour aider les ouvriers",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    1
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 356,
+    "bonnesBrut": "2",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "roles-et-missions-des-agents-31",
+   "theme": "Rôles et missions des agents",
+   "sousTheme": "Rondes et surveillance des travaux",
+   "sousThemeNum": "4",
+   "numero": "31",
+   "question": "Dans quel cas doit-on rédiger un permis de feu dans un établissement recevant du public ?",
+   "reponses": [
+    "lors de l'utilisation d'un transpalette à gaz dans un local",
+    "A l'occasion de travaux par points chauds",
+    "A la mise en place d'une zone fumeur",
+    "lors de la mise en fonction d'une chaudiére gaz",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    1
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 368,
+    "bonnesBrut": "2",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "roles-et-missions-des-agents-32",
+   "theme": "Rôles et missions des agents",
+   "sousTheme": "Mise en œuvre des MS (méthode, protection individuelle,…)",
+   "sousThemeNum": "5",
+   "numero": "32",
+   "question": "Parmi ces propositions, quel type d'extincteur doit-on utiliser en priorité sur un feu de tableau électrique, ?",
+   "reponses": [
+    "extincteur à eau pulvérisée",
+    "extincteur à CO2",
+    "extincteur à poudre",
+    "extincteur au halon",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    1
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 380,
+    "bonnesBrut": "2",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "roles-et-missions-des-agents-33",
+   "theme": "Rôles et missions des agents",
+   "sousTheme": "Mise en œuvre des MS (méthode, protection individuelle,…)",
+   "sousThemeNum": "5",
+   "numero": "33",
+   "question": "Parmi ces propositions, quel type d'extincteur doit-on privilégier sur un feu de matelas ?",
+   "reponses": [
+    "extincteur à eau pulvérisée",
+    "extincteur à poudre",
+    "extincteur à CO2",
+    "extincteur au halon",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    0
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 392,
+    "bonnesBrut": "1",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "roles-et-missions-des-agents-34",
+   "theme": "Rôles et missions des agents",
+   "sousTheme": "Consignes de sécurité et main courante",
+   "sousThemeNum": "2",
+   "numero": "34",
+   "question": "Sur la main courante je note :",
+   "reponses": [
+    "Les événements liés à la sécurité.",
+    "La prise et la fin de service",
+    "Les interventions du personnel de sécurité.",
+    "Les messages téléphoniques pour le personnel du service.",
+    "Aucune des réponses précédentes."
+   ],
+   "correctes": [
+    0,
+    1,
+    2
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 404,
+    "bonnesBrut": "1 2 3",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "roles-et-missions-des-agents-35",
+   "theme": "Rôles et missions des agents",
+   "sousTheme": "Autres",
+   "sousThemeNum": "7",
+   "numero": "35",
+   "question": "Qu'est-ce qu'un registre de sécurité ?",
+   "reponses": [
+    "Un document contenant l'état nominatif du personnel du service de sécurité incendie",
+    "Un document contenant les dates de vérification des installations de sécurité.",
+    "Un document contenant les factures des organismes agréés",
+    "Un document reprenant tout ce qui se passe journellement dans le bâtiment.",
+    "Un document précisant l'inventaire des moyens de secours.",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    0,
+    1,
+    4
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 416,
+    "bonnesBrut": "1 2 5",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "roles-et-missions-des-agents-36",
+   "theme": "Rôles et missions des agents",
+   "sousTheme": "Autres",
+   "sousThemeNum": "7",
+   "numero": "36",
+   "question": "Les secours étant en route, vous constatez que la voie engin est occupée par un véhicule en panne. Que faites-vous en premier ?",
+   "reponses": [
+    "Je pars à la recherche du propriétaire",
+    "J'informe le P.C Sécurité",
+    "Je cherche du renfort pour tenter de pousser le véhicule",
+    "Je ne fais rien",
+    "J'appelle la police",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    1
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 428,
+    "bonnesBrut": "2",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "roles-et-missions-des-agents-37",
+   "theme": "Rôles et missions des agents",
+   "sousTheme": "Autres",
+   "sousThemeNum": "7",
+   "numero": "37",
+   "question": "Suite à une évacuation , vous constatez l'absence d'une personne. Que faites-vous ?",
+   "reponses": [
+    "Je ne fais rien",
+    "Je préviens le commandant des opérations de secours",
+    "Je pars à sa recherche",
+    "J'attends son arrivée",
+    "Je préviens mon chef d'équipe",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    4
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 440,
+    "bonnesBrut": "5",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "roles-et-missions-des-agents-38",
+   "theme": "Rôles et missions des agents",
+   "sousTheme": "Rondes et surveillance des travaux",
+   "sousThemeNum": "4",
+   "numero": "38",
+   "question": "Lors d'une ronde vous découvrez une victime inconsciente. Que faîtes vous ?",
+   "reponses": [
+    "Je continue la ronde et je préviens le P.C Sécurité",
+    "Je prends en charge la victime",
+    "J'alerte les pompiers",
+    "J'alerte le P.C Sécurité",
+    "Aucune des réponses précédentes"
+   ],
+   "correctes": [
+    1,
+    3
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 452,
+    "bonnesBrut": "2 4",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "roles-et-missions-des-agents-39",
+   "theme": "Rôles et missions des agents",
+   "sousTheme": "Mise en œuvre des MS (méthode, protection individuelle,…)",
+   "sousThemeNum": "5",
+   "numero": "39",
+   "question": "En cours de ronde vous découvrez un début d'incendie dans le local T.G.B.T. Que faites vous ?",
+   "reponses": [
+    "Je vais au PC sécurité attendre les secours",
+    "J'informe le PC sécurité par radio",
+    "Je vais accueillir les secours publics à l'accès pompiers",
+    "Je tente l'extinction en prenant les précautions d'usage",
+    "Je rassemble le personnel pour leur demander des renforts",
+    "Aucune des réponses précédentes"
+   ],
+   "correctes": [
+    1,
+    3
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 464,
+    "bonnesBrut": "2 4",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "roles-et-missions-des-agents-40",
+   "theme": "Rôles et missions des agents",
+   "sousTheme": "Rondes et surveillance des travaux",
+   "sousThemeNum": "4",
+   "numero": "40",
+   "question": "En cours de ronde vous sentez une odeur suspecte. Vous :",
+   "reponses": [
+    "Effectuez la levée de doute",
+    "Poursuivez votre ronde",
+    "Prévenez votre PC Sécurité",
+    "Prévenez les pompiers",
+    "Aucune des réponses précédentes"
+   ],
+   "correctes": [
+    0,
+    2
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 476,
+    "bonnesBrut": "1 3",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "roles-et-missions-des-agents-41",
+   "theme": "Rôles et missions des agents",
+   "sousTheme": "Rondes et surveillance des travaux",
+   "sousThemeNum": "4",
+   "numero": "41",
+   "question": "Vous faites une ronde et on vous prévient d'une détection incendie. Immédiatement vous :",
+   "reponses": [
+    "Rejoignez votre PC au plus vite",
+    "Effectuez la levée de doute",
+    "Poursuivez votre ronde et attendez les instructions",
+    "Prévenez les pompiers",
+    "Aucune des réponses précédentes"
+   ],
+   "correctes": [
+    1
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 488,
+    "bonnesBrut": "2",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "roles-et-missions-des-agents-42",
+   "theme": "Rôles et missions des agents",
+   "sousTheme": "Rondes et surveillance des travaux",
+   "sousThemeNum": "4",
+   "numero": "42",
+   "question": "Lors d'une ronde d'ouverture quelle est l'action primordiale à effectuer ?",
+   "reponses": [
+    "Mettre en fonction l'éclairage de remplacement",
+    "Mettre en fonction l'éclairage de sécurité",
+    "S'assurer de la vacuité des dégagements",
+    "Contrôler la pression des R.I.A",
+    "Aucune des réponses précédentes"
+   ],
+   "correctes": [
+    2
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 500,
+    "bonnesBrut": "3",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "roles-et-missions-des-agents-43",
+   "theme": "Rôles et missions des agents",
+   "sousTheme": "Rondes et surveillance des travaux",
+   "sousThemeNum": "4",
+   "numero": "43",
+   "question": "Au cours de votre ronde vous constatez qu'un extincteur est absent. Que faites vous en premier ?",
+   "reponses": [
+    "J'alerte les pompiers",
+    "J'alerte la direction",
+    "Rien",
+    "Je pars à sa recherche",
+    "J'informe le P.C.S",
+    "Aucune des réponses précédentes"
+   ],
+   "correctes": [
+    4
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 512,
+    "bonnesBrut": "5",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "roles-et-missions-des-agents-44",
+   "theme": "Rôles et missions des agents",
+   "sousTheme": "Mise en œuvre des MS (méthode, protection individuelle,…)",
+   "sousThemeNum": "5",
+   "numero": "44",
+   "question": "Lors d'une levée de doute que faites vous en premier si vous constatez qu'il y a effectivement le feu dans le local ?",
+   "reponses": [
+    "J'entre en me protégeant",
+    "Je confirme l'alarme",
+    "J'arrose la porte",
+    "Je commence l'extinction",
+    "Aucune des réponses précédentes"
+   ],
+   "correctes": [
+    1
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 524,
+    "bonnesBrut": "2",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "roles-et-missions-des-agents-45",
+   "theme": "Rôles et missions des agents",
+   "sousTheme": "Rondes et surveillance des travaux",
+   "sousThemeNum": "4",
+   "numero": "45",
+   "question": "Mon chef d'équipe me demande de contrôler un travail par point chaud venant de se terminer.",
+   "reponses": [
+    "Je remets en service la D.A.I.",
+    "Je contrôle les lieux du travail",
+    "J'inspecte les locaux avoisinants",
+    "Je range les moyens d'extinction et de protection supplémentaires",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    1,
+    2,
+    3
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 536,
+    "bonnesBrut": "2 3 4",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "roles-et-missions-des-agents-46",
+   "theme": "Rôles et missions des agents",
+   "sousTheme": "Mise en œuvre des MS (méthode, protection individuelle,…)",
+   "sousThemeNum": "5",
+   "numero": "46",
+   "question": "Lors d'une ronde, vous découvrez un incendie dans une salle de réunion inoccupée. Il est manifestement trop tard pour maitriser le feu, que faites-vous ?",
+   "reponses": [
+    "je tente tout de même d'éteindre le feu avec un extincteur",
+    "j'ouvre les portes",
+    "je referme la porte",
+    "je sauve les meubles et le matériel informatique",
+    "j'informe le poste de sécurité",
+    "je déclenche l'alarme",
+    "aucune des réponses précédentes"
+   ],
+   "correctes": [
+    2,
+    4,
+    5
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 548,
+    "bonnesBrut": "3 5 6",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "roles-et-missions-des-agents-47",
+   "theme": "Rôles et missions des agents",
+   "sousTheme": "Le service de sécurité (Arrêté, missions, …)",
+   "sousThemeNum": "1",
+   "numero": "47",
+   "question": "Qui assure la permanence au poste de sécurité ?",
+   "reponses": [
+    "L'agent de sécurité incendie SSIAP 1",
+    "Le chef d'équipe sécurité incendie SSIAP 2",
+    "Le directeur du site",
+    "Tout le personnel de l'établissement",
+    "Aucune des réponses précédentes"
+   ],
+   "correctes": [
+    0,
+    1
+   ],
+   "multiple": true,
+   "_source": {
+    "ligne": 560,
+    "bonnesBrut": "1 2",
+    "indicesInvalides": []
+   }
+  },
+  {
+   "id": "roles-et-missions-des-agents-48",
+   "theme": "Rôles et missions des agents",
+   "sousTheme": "Mise en œuvre des MS (méthode, protection individuelle,…)",
+   "sousThemeNum": "5",
+   "numero": "48",
+   "question": "Lors d'une ronde,on soupçonne un début d'incendie dans un local. Que faites vous ?",
+   "reponses": [
+    "J'ouvre la porte sans prendre de précautions particulières",
+    "Je ne mène aucune action car c'est dangereux",
+    "Je préviens seulement les pompiers",
+    "Je préviens seulement le chef du service de sécurité",
+    "Je fais évacuer l'établissement par précaution",
+    "Aucune des réponses précédentes"
+   ],
+   "correctes": [
+    5
+   ],
+   "multiple": false,
+   "_source": {
+    "ligne": 572,
+    "bonnesBrut": "6",
+    "indicesInvalides": []
+   }
+  }
+ ]
+}

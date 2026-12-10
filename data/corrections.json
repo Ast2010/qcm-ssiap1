@@ -1,0 +1,452 @@
+[
+ {
+  "id": "feu-04",
+  "champ": "reponses.1",
+  "avant": "Inimflammable",
+  "apres": "Ininflammable",
+  "type": "typo",
+  "note": "réponse fausse (distracteur) : vérifier que la faute n'est pas volontaire",
+  "appliquer": true
+ },
+ {
+  "id": "feu-11",
+  "champ": "reponses.0",
+  "avant": "compléte",
+  "apres": "complète",
+  "type": "typo",
+  "note": "",
+  "appliquer": true
+ },
+ {
+  "id": "feu-12",
+  "champ": "question",
+  "avant": "éléménts",
+  "apres": "éléments",
+  "type": "typo",
+  "note": "",
+  "appliquer": true
+ },
+ {
+  "id": "feu-12",
+  "champ": "reponses.0",
+  "avant": "revetement",
+  "apres": "revêtement",
+  "type": "typo",
+  "note": "",
+  "appliquer": true
+ },
+ {
+  "id": "feu-14",
+  "champ": "question",
+  "avant": "la réaction au feu",
+  "apres": "La réaction au feu",
+  "type": "majuscule",
+  "note": "",
+  "appliquer": true
+ },
+ {
+  "id": "feu-19",
+  "champ": "reponses.2",
+  "avant": "accés",
+  "apres": "accès",
+  "type": "typo",
+  "note": "",
+  "appliquer": true
+ },
+ {
+  "id": "feu-24",
+  "champ": "question",
+  "avant": "Parmis",
+  "apres": "Parmi",
+  "type": "typo",
+  "note": "",
+  "appliquer": true
+ },
+ {
+  "id": "erp-07",
+  "champ": "question",
+  "avant": "régles",
+  "apres": "règles",
+  "type": "typo",
+  "note": "",
+  "appliquer": true
+ },
+ {
+  "id": "erp-08",
+  "champ": "question",
+  "avant": "Quelles sont les principes",
+  "apres": "Quels sont les principes",
+  "type": "typo",
+  "note": "",
+  "appliquer": true
+ },
+ {
+  "id": "erp-09",
+  "champ": "question",
+  "avant": "posséde",
+  "apres": "possède",
+  "type": "typo",
+  "note": "",
+  "appliquer": true
+ },
+ {
+  "id": "erp-21",
+  "champ": "question",
+  "avant": "En régle",
+  "apres": "En règle",
+  "type": "typo",
+  "note": "",
+  "appliquer": true
+ },
+ {
+  "id": "igh-03",
+  "champ": "question",
+  "avant": "En régle",
+  "apres": "En règle",
+  "type": "typo",
+  "note": "",
+  "appliquer": true
+ },
+ {
+  "id": "les-ms-21",
+  "champ": "question",
+  "avant": "En régle",
+  "apres": "En règle",
+  "type": "typo",
+  "note": "",
+  "appliquer": true
+ },
+ {
+  "id": "classement-igh-05",
+  "champ": "reponses.0",
+  "avant": "50 mètres pour les immeuble à",
+  "apres": "50 mètres pour les immeubles à",
+  "type": "typo",
+  "note": "",
+  "appliquer": true
+ },
+ {
+  "id": "classement-igh-07",
+  "champ": "question",
+  "avant": "métres",
+  "apres": "mètres",
+  "type": "typo",
+  "note": "",
+  "appliquer": true
+ },
+ {
+  "id": "igh-14",
+  "champ": "question",
+  "avant": "exterieure",
+  "apres": "extérieure",
+  "type": "typo",
+  "note": "",
+  "appliquer": true
+ },
+ {
+  "id": "igh-21",
+  "champ": "reponses.5",
+  "avant": "Aucune des réponse précédentes.",
+  "apres": "Aucune des réponses précédentes.",
+  "type": "typo",
+  "note": "",
+  "appliquer": true
+ },
+ {
+  "id": "igh-24",
+  "champ": "question",
+  "avant": "maximun",
+  "apres": "maximum",
+  "type": "typo",
+  "note": "",
+  "appliquer": true
+ },
+ {
+  "id": "i-t-18",
+  "champ": "reponses.0",
+  "avant": "57 C°",
+  "apres": "57 °C",
+  "type": "typo",
+  "note": "",
+  "appliquer": true
+ },
+ {
+  "id": "i-t-18",
+  "champ": "reponses.1",
+  "avant": "68 C°",
+  "apres": "68 °C",
+  "type": "typo",
+  "note": "",
+  "appliquer": true
+ },
+ {
+  "id": "i-t-18",
+  "champ": "reponses.2",
+  "avant": "79 C°",
+  "apres": "79 °C",
+  "type": "typo",
+  "note": "",
+  "appliquer": true
+ },
+ {
+  "id": "i-t-18",
+  "champ": "reponses.3",
+  "avant": "90 C°",
+  "apres": "90 °C",
+  "type": "typo",
+  "note": "",
+  "appliquer": true
+ },
+ {
+  "id": "i-t-19",
+  "champ": "question",
+  "avant": "L'accés",
+  "apres": "L'accès",
+  "type": "typo",
+  "note": "",
+  "appliquer": true
+ },
+ {
+  "id": "i-t-21",
+  "champ": "reponses.0",
+  "avant": "Etre inacessibles au public",
+  "apres": "Etre inaccessibles au public",
+  "type": "typo",
+  "note": "",
+  "appliquer": true
+ },
+ {
+  "id": "i-t-21",
+  "champ": "reponses.3",
+  "avant": "Inacessibles et autopilotés",
+  "apres": "Inaccessibles et autopilotés",
+  "type": "typo",
+  "note": "",
+  "appliquer": true
+ },
+ {
+  "id": "les-ms-08",
+  "champ": "question",
+  "avant": "CO²",
+  "apres": "CO2",
+  "type": "typo",
+  "note": "",
+  "appliquer": true
+ },
+ {
+  "id": "les-ms-18",
+  "champ": "question",
+  "avant": "Combien de colonne sèche",
+  "apres": "Combien de colonnes sèches",
+  "type": "typo",
+  "note": "",
+  "appliquer": true
+ },
+ {
+  "id": "les-ms-18",
+  "champ": "reponses.2",
+  "avant": "Une par facade",
+  "apres": "Une par façade",
+  "type": "typo",
+  "note": "",
+  "appliquer": true
+ },
+ {
+  "id": "les-ms-19",
+  "champ": "question",
+  "avant": "séche",
+  "apres": "sèche",
+  "type": "typo",
+  "note": "",
+  "appliquer": true
+ },
+ {
+  "id": "les-ms-24",
+  "champ": "question",
+  "avant": "séche",
+  "apres": "sèche",
+  "type": "typo",
+  "note": "",
+  "appliquer": true
+ },
+ {
+  "id": "le-ssi-10",
+  "champ": "question",
+  "avant": "Quel est la fonction",
+  "apres": "Quelle est la fonction",
+  "type": "typo",
+  "note": "",
+  "appliquer": true
+ },
+ {
+  "id": "le-ssi-17",
+  "champ": "reponses.3",
+  "avant": "zône",
+  "apres": "zone",
+  "type": "typo",
+  "note": "",
+  "appliquer": true
+ },
+ {
+  "id": "le-ssi-22",
+  "champ": "question",
+  "avant": "trouve-t- on",
+  "apres": "trouve-t-on",
+  "type": "espaces",
+  "note": "",
+  "appliquer": true
+ },
+ {
+  "id": "le-ssi-24",
+  "champ": "question",
+  "avant": "élements",
+  "apres": "éléments",
+  "type": "typo",
+  "note": "",
+  "appliquer": true
+ },
+ {
+  "id": "le-ssi-25",
+  "champ": "reponses.0",
+  "avant": "sur la positions des DAS",
+  "apres": "sur la position des DAS",
+  "type": "typo",
+  "note": "",
+  "appliquer": true
+ },
+ {
+  "id": "le-ssi-27",
+  "champ": "reponses.3",
+  "avant": "limitéé",
+  "apres": "limitée",
+  "type": "typo",
+  "note": "",
+  "appliquer": true
+ },
+ {
+  "id": "roles-et-missions-des-agents-01",
+  "champ": "reponses.1",
+  "avant": "contrôle d'accés",
+  "apres": "contrôle d'accès",
+  "type": "typo",
+  "note": "",
+  "appliquer": true
+ },
+ {
+  "id": "roles-et-missions-des-agents-02",
+  "champ": "question",
+  "avant": "Parmis",
+  "apres": "Parmi",
+  "type": "typo",
+  "note": "",
+  "appliquer": true
+ },
+ {
+  "id": "roles-et-missions-des-agents-11",
+  "champ": "question",
+  "avant": "ronde,vous",
+  "apres": "ronde, vous",
+  "type": "espaces",
+  "note": "",
+  "appliquer": true
+ },
+ {
+  "id": "roles-et-missions-des-agents-48",
+  "champ": "question",
+  "avant": "ronde,on",
+  "apres": "ronde, on",
+  "type": "espaces",
+  "note": "",
+  "appliquer": true
+ },
+ {
+  "id": "roles-et-missions-des-agents-15",
+  "champ": "reponses.0",
+  "avant": "defauts",
+  "apres": "défauts",
+  "type": "typo",
+  "note": "",
+  "appliquer": true
+ },
+ {
+  "id": "roles-et-missions-des-agents-17",
+  "champ": "reponses.2",
+  "avant": "détecteurs automatique d'incendie",
+  "apres": "détecteurs automatiques d'incendie",
+  "type": "typo",
+  "note": "",
+  "appliquer": true
+ },
+ {
+  "id": "roles-et-missions-des-agents-19",
+  "champ": "reponses.2",
+  "avant": "recepteurs",
+  "apres": "récepteurs",
+  "type": "typo",
+  "note": "",
+  "appliquer": true
+ },
+ {
+  "id": "roles-et-missions-des-agents-31",
+  "champ": "reponses.3",
+  "avant": "chaudiére",
+  "apres": "chaudière",
+  "type": "typo",
+  "note": "",
+  "appliquer": true
+ },
+ {
+  "id": "roles-et-missions-des-agents-32",
+  "champ": "question",
+  "avant": "électrique, ?",
+  "apres": "électrique ?",
+  "type": "espaces",
+  "note": "",
+  "appliquer": true
+ },
+ {
+  "id": "roles-et-missions-des-agents-37",
+  "champ": "question",
+  "avant": "évacuation ,",
+  "apres": "évacuation,",
+  "type": "espaces",
+  "note": "",
+  "appliquer": true
+ },
+ {
+  "id": "roles-et-missions-des-agents-38",
+  "champ": "question",
+  "avant": "Que faîtes vous",
+  "apres": "Que faites-vous",
+  "type": "typo",
+  "note": "",
+  "appliquer": true
+ },
+ {
+  "id": "*theme:ERP",
+  "champ": "sousTheme",
+  "avant": "Textes et therminologie",
+  "apres": "Textes et terminologie",
+  "type": "typo",
+  "note": "libellé de sous-thème",
+  "appliquer": true
+ },
+ {
+  "id": "*theme:I T",
+  "champ": "sousTheme",
+  "avant": "Colonnes séches et humides",
+  "apres": "Colonnes sèches et humides",
+  "type": "typo",
+  "note": "libellé de sous-thème",
+  "appliquer": true
+ },
+ {
+  "id": "*theme:Feu",
+  "champ": "sousTheme",
+  "avant": "Resistance au feu",
+  "apres": "Résistance au feu",
+  "type": "typo",
+  "note": "libellé de sous-thème",
+  "appliquer": true
+ }
+]
