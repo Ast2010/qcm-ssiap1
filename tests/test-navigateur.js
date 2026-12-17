@@ -108,38 +108,48 @@ require("fs").mkdirSync(CAPTURES, { recursive: true });
     await p.screenshot({ path: CAPTURES + "/4-fiches.png", fullPage: false });
   });
 
-  await test("examen : 30 questions de tous les thèmes, grille, à revoir", async () => {
+  await test("examen : 30 questions, 1 min par question, sans retour, réponses dans l'ordre de l'Excel", async () => {
     await p.click("#b-accueil");
     await p.click('[data-action="examen"]');
+    assert.strictEqual(await p.locator("#opt-mel").count(), 0);          // plus d'option de mélange
     await p.click('[data-action="go"]');
     assert.strictEqual(await p.locator(".grille-q button").count(), 30);
-    assert(/^\d\d:\d\d$/.test(await p.textContent("#chrono")));
-    await p.keyboard.press("r");
-    assert(await p.locator(".grille-q button.revoir").count() === 1);
+    assert.strictEqual(await p.textContent("#chrono"), "01:00");
+    assert.strictEqual(await p.locator('[data-action="prec"]').count(), 0);   // pas de retour en arrière
+    assert.strictEqual(await p.locator('[data-action="revoir"]').count(), 0);
+    // Les réponses affichées sont exactement celles de l'Excel, dans le même ordre
+    const memeOrdre = await p.evaluate(() => {
+      const t = document.querySelector(".enonce").textContent;
+      const aff = [...document.querySelectorAll(".reponse .texte")].map(x => x.textContent);
+      return window.QCM_DONNEES.questions.some(q => q.question === t && JSON.stringify(q.reponses) === JSON.stringify(aff));
+    });
+    assert(memeOrdre, "ordre des réponses différent de l'Excel");
     await p.screenshot({ path: CAPTURES + "/5-examen.png", fullPage: true });
-    // 12 bonnes réponses, puis le reste faux -> 12/30 = ADMIS (seuil)
+    // 18 bonnes réponses sur 30 -> 12/20 = ADMIS (seuil)
     for (let i = 0; i < 30; i++) {
-      await repondreJuste(p, i < 12);
+      await repondreJuste(p, i < 18);
       if (i < 29) await p.click('[data-action="suiv"]');
     }
-    assert.strictEqual(await p.locator(".grille-q button.repondue").count(), 30);
+    await p.keyboard.press("ArrowLeft");                                   // ignoré
+    assert((await p.textContent(".compteur")).includes("Question 30 / 30"));
     await p.click('aside [data-action="terminer"]');
     await p.click('dialog [value="oui"]');
-    assert.strictEqual((await p.textContent(".verdict .note")).trim(), "12 / 30");
+    assert.strictEqual((await p.textContent(".verdict .note")).trim(), "12 / 20");
     assert.strictEqual((await p.textContent(".verdict .mention")).trim(), "ADMIS");
+    assert((await p.textContent(".verdict")).includes("18 bonnes réponses sur 30"));
     assert.strictEqual(await p.locator(".correction-item").count(), 30);
     assert.strictEqual(await p.locator(".correction-item .explication").count(), 30);
     await p.screenshot({ path: CAPTURES + "/6-resultat.png" });
   });
 
-  await test("refaire uniquement mes erreurs (18)", async () => {
+  await test("refaire uniquement mes erreurs (12)", async () => {
     await p.click('[data-action="erreurs"]');
-    assert((await p.textContent(".compteur")).includes("/ 18"));
+    assert((await p.textContent(".compteur")).includes("/ 12"));
   });
 
   await test("statistiques, historique, points faibles", async () => {
     await p.click("#b-accueil");
-    assert((await p.textContent(".chiffres")).includes("12/30"));
+    assert((await p.textContent(".chiffres")).includes("12/20"));
     await p.click('[data-action="stats"]');
     assert(await p.locator("text=Admis").count() >= 1);
     assert(await p.isVisible('[data-action="faibles"]'));
@@ -157,19 +167,25 @@ require("fs").mkdirSync(CAPTURES, { recursive: true });
     await p.click("#b-sombre"); await p.click("#b-proj");
   });
 
-  await test("chrono : fin automatique à 0", async () => {
+  await test("chrono : 1 min par question, passage auto, fin auto après la 30e", async () => {
     const q = await nouvellePage();
     await q.clock.install();
     await q.goto(URL);
     await q.click('[data-action="examen"]');
     await q.click('[data-action="go"]');
-    await q.clock.runFor(39 * 60 * 1000);
-    assert.strictEqual(await q.textContent("#chrono"), "01:00");
+    await q.clock.runFor(50 * 1000);
+    assert.strictEqual(await q.textContent("#chrono"), "00:10");
     assert(await q.evaluate(() => document.getElementById("chrono").classList.contains("alerte")));
-    await q.clock.runFor(61 * 1000);
+    await q.clock.runFor(11 * 1000);
+    assert((await q.textContent(".compteur")).includes("Question 2 / 30"));
+    assert.strictEqual(await q.textContent("#chrono"), "00:59");          // passage à 60 s, puis 1 s écoulée
+    await q.click('[data-action="suiv"]');                                  // passer avant la fin du temps
+    assert((await q.textContent(".compteur")).includes("Question 3 / 30"));
+    assert.strictEqual(await q.textContent("#chrono"), "01:00");
+    await q.clock.runFor(28 * 61 * 1000);
     assert(await q.isVisible(".verdict"));
     assert((await q.textContent(".sous-titre")).includes("Temps écoulé"));
-    assert.strictEqual((await q.textContent(".verdict .note")).trim(), "0 / 30");
+    assert.strictEqual((await q.textContent(".verdict .note")).trim(), "0 / 20");
   });
 
   await test("smartphone (390 px) : pas de débordement horizontal", async () => {
@@ -181,6 +197,74 @@ require("fs").mkdirSync(CAPTURES, { recursive: true });
       assert(w <= 390, "largeur " + w + " px");
       await m.screenshot({ path: CAPTURES + "/9-mobile-" + (etape || "accueil") + ".png", fullPage: true });
     }
+  });
+
+  /** Joue un défi complet : nbJustes bonnes réponses puis des fausses. Renvoie les énoncés vus. */
+  async function jouerDefi(page, nbJustes) {
+    const vus = [];
+    const n = await page.locator(".grille-q button").count();
+    for (let i = 0; i < n; i++) {
+      vus.push(await page.textContent(".enonce"));
+      await repondreJuste(page, i < nbJustes);
+      if (i < n - 1) await page.click('[data-action="suiv"]');
+    }
+    await page.click('aside [data-action="terminer"]');
+    await page.click('dialog [value="oui"]');
+    return vus;
+  }
+
+  await test("défi du jour : 20 questions, score officiel, badges, partage", async () => {
+    const d = await nouvellePage({ viewport: { width: 1280, height: 900 } });
+    await d.goto(URL);
+    await d.click('[data-action="defis"]');
+    await d.fill("#pseudo", "Sarah");
+    await d.click('[data-action="jour"]');
+    assert.strictEqual(await d.locator(".grille-q button").count(), 20);
+    assert(/^\d\d:\d\d$/.test(await d.textContent("#chrono")));
+    await jouerDefi(d, 20);
+    assert.strictEqual((await d.textContent(".verdict .note")).trim(), "20 / 20");
+    assert((await d.textContent(".verdict")).includes("score officiel"));
+    assert((await d.textContent(".nouveaux-badges")).includes("Sans faute"));
+    assert((await d.textContent(".partage .apercu")).includes("20/20"));
+    assert.strictEqual(await d.locator(".correction-item").count(), 20);
+    await d.screenshot({ path: CAPTURES + "/11-defi-resultat.png" });
+    // Un 2e essai le même jour n'écrase pas le score officiel
+    await d.click('[data-action="defis"]');
+    assert((await d.textContent(".resultat-jour")).includes("20/20"));
+    await d.screenshot({ path: CAPTURES + "/12-defis.png", fullPage: true });
+    await d.click('[data-action="rejouer"]');
+    await jouerDefi(d, 3);
+    assert((await d.textContent(".verdict")).includes("non compté"));
+    await d.click('[data-action="defis"]');
+    assert((await d.textContent(".resultat-jour")).includes("20/20"));
+    assert((await d.textContent(".records")).includes("🔥 1"));
+  });
+
+  await test("duel par lien : mêmes questions chez l'adversaire, comparaison des scores", async () => {
+    const a = await nouvellePage({ viewport: { width: 1280, height: 900 } });
+    await a.goto(URL);
+    await a.click('[data-action="defis"]');
+    await a.fill("#pseudo", "Hélène");
+    await a.click('[data-action="duel"]');
+    const vusA = await jouerDefi(a, 12);
+    assert.strictEqual((await a.textContent(".verdict .note")).trim(), "12 / 20");
+    const wa = decodeURIComponent((await a.getAttribute(".btn-whatsapp", "href")).split("text=")[1]);
+    const code = wa.match(/#duel=([A-Za-z0-9_-]+)/)[1];
+
+    const b = await nouvellePage({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true });
+    await b.goto(URL + "#duel=" + code);
+    assert((await b.textContent("h1")).includes("Hélène te défie"));
+    assert((await b.textContent(".score-a-battre")).includes("12/20"));
+    await b.screenshot({ path: CAPTURES + "/13-duel-recu.png" });
+    await b.fill("#pseudo", "Karim");
+    await b.click('[data-action="go"]');
+    const vusB = await jouerDefi(b, 15);
+    assert.deepStrictEqual(vusB, vusA, "les deux joueurs doivent avoir les mêmes questions dans le même ordre");
+    assert((await b.textContent(".duel-face")).includes("Tu gagnes"));
+    assert((await b.textContent(".nouveaux-badges")).includes("Vainqueur"));
+    await b.screenshot({ path: CAPTURES + "/14-duel-gagne.png" });
+    await b.click('[data-action="defis"]');
+    assert((await b.textContent("body")).includes("contre Hélène"));
   });
 
   await test("impression : sujet + corrigé sur pages séparées", async () => {

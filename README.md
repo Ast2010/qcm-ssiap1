@@ -13,9 +13,11 @@ Pour la distribuer, il suffit de copier ce seul fichier (clé USB, e-mail, Drive
 
 - **Entraînement par thème** : onglets comme dans Excel pour choisir un ou plusieurs thèmes (et sous-thèmes), correction immédiate.
 - **Révision / fiches** : toutes les questions avec leurs bonnes réponses, filtre par thème + recherche.
-- **Examen blanc** : 30 questions tirées au hasard dans tous les thèmes, 40 min, notation tout ou rien, admis ≥ 12/30, impression sujet + corrigé.
+- **Examen blanc** : 30 questions tirées au hasard dans tous les thèmes, **1 minute par question** (passage automatique, pas de retour en arrière), notation tout ou rien ramenée **sur 20**, admis ≥ 12/20 (18 bonnes réponses sur 30), impression sujet + corrigé.
+- Les réponses restent **dans l'ordre du fichier Excel** (jamais mélangées). `python scripts/compare_excel.py` vérifie que questions et réponses sont identiques à l'Excel.
+- **Défis & duels** (sans serveur) : défi du jour (mêmes 20 questions pour tous, tirées selon la date), duels par lien WhatsApp (l'ami reçoit exactement les mêmes questions), séries de jours, records et badges. Réglages dans `DEFI` en haut de `src/app.js`.
 - **Statistiques** : historique, réussite par thème, « Mes points faibles » (enregistré sur l'appareil uniquement).
-- Clavier : `1`–`7` cocher · `Entrée` valider/suivante · `←` `→` naviguer · `R` à revoir (examen).
+- Clavier : `1`–`7` cocher · `Entrée` valider/suivante · `←` `→` naviguer.
 - Boutons en haut : mode sombre, **Projection** (grand texte pour vidéoprojecteur), plein écran.
 
 ## Modifier la dédicace
